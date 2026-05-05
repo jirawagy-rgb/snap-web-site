@@ -1,0 +1,119 @@
+---
+permalink: /zasady-osobnich-udaju/
+pageId: privacy
+---
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zásady ochrany osobních údajů | SNAP Nový Bor</title>
+    <meta
+      name="description"
+      content="Informace o zpracování osobních údajů a cookies na webu SNAP servisu v Novém Boru."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#FF5A36" />
+    <link rel="canonical" href="{{ business.url }}zasady-osobnich-udaju/" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230F1729%22/%3E%3Ccircle cx=%2250%22 cy=%2218%22 r=%227%22 fill=%22%23FF5A36%22/%3E%3Ctext x=%2250%25%22 y=%2258%25%22 font-family=%22Arial Black,sans-serif%22 font-size=%2240%22 font-weight=%22900%22 fill=%22%23FFF8F0%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3ES%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Bricolage+Grotesque:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/tokens.css" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/utilities.css" />
+    <link rel="stylesheet" href="/css/accessibility.css" />
+  </head>
+  <body>
+    {%- include "header.html" -%}
+
+    <main class="policy-page">
+      <section class="service-page-hero policy-hero">
+        <div class="container">
+          <nav class="breadcrumbs" aria-label="Drobečková navigace">
+            <a href="/">Úvod</a>
+            <span aria-hidden="true">/</span>
+            <span>Zásady ochrany osobních údajů</span>
+          </nav>
+          <span class="section-eyebrow">Soukromí a cookies</span>
+          <h1>Zásady ochrany osobních údajů</h1>
+          <p>
+            Níže najdete stručné informace o tom, jak SNAP nakládá s údaji z poptávek,
+            telefonické domluvy a cookies na tomto webu.
+          </p>
+          <p class="policy-updated">Aktualizováno: 4. května 2026</p>
+        </div>
+      </section>
+
+      <section class="policy-content">
+        <div class="container policy-container">
+          <h2>Správce údajů</h2>
+          <p>
+            Správcem osobních údajů je {{ business.name }}, {{ business.addressFull }}. Pro dotazy
+            k ochraně osobních údajů volejte
+            <a href="{{ business.phoneHref }}" data-contact-link>
+              <span data-contact-display>{{ business.phoneDisplay }}</span> </a
+            >.
+          </p>
+
+          <h2>Jaké údaje zpracováváme</h2>
+          <p>
+            Pokud nás kontaktujete, zpracováváme údaje, které nám sami předáte: jméno, telefon,
+            typ zařízení, popis závady a další informace nutné pro domluvu servisu. Web může dále
+            ukládat technické údaje nezbytné pro fungování stránky a vaše nastavení cookies.
+          </p>
+
+          <h2>Proč údaje používáme</h2>
+          <p>
+            Údaje používáme k odpovědi na poptávku, domluvě termínu, provedení servisu, vyřízení
+            případné reklamace a splnění zákonných povinností. Analytické nebo marketingové skripty
+            spouštíme pouze po vašem souhlasu, pokud jsou na webu nakonfigurované.
+          </p>
+
+          <h2>Kdo má k údajům přístup</h2>
+          <p>
+            Údaje nepředáváme třetím stranám pro jejich vlastní marketing. Přístup mohou mít pouze
+            nezbytní poskytovatelé služeb, například hosting, odesílací služba formuláře, analytický
+            nástroj po udělení souhlasu nebo účetní a právní podpora, pokud to situace vyžaduje.
+          </p>
+
+          <h2>Jak dlouho údaje držíme</h2>
+          <p>
+            Poptávky uchováváme jen po dobu nutnou k jejich vyřízení a následné ochraně oprávněných
+            zájmů, obvykle nejdéle 12 měsíců. Doklady související s objednávkou nebo opravou
+            uchováváme po dobu stanovenou právními předpisy.
+          </p>
+
+          <h2>Cookies</h2>
+          <p>
+            Nezbytné cookies slouží pro správné fungování webu a uložení vaší volby. Analytické a
+            marketingové cookies jsou volitelné. Své nastavení můžete kdykoli změnit odkazem
+            „Nastavení cookies“ v patičce webu.
+          </p>
+
+          <h2>Vaše práva</h2>
+          <p>
+            Máte právo požádat o přístup k údajům, opravu, výmaz, omezení zpracování nebo vznést
+            námitku. Souhlas s volitelnými cookies můžete kdykoli odvolat. Pokud máte za to, že s
+            údaji nenakládáme správně, můžete se obrátit také na Úřad pro ochranu osobních údajů.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    {%- include "footer.html" -%}
+    {%- include "floating-actions.html" -%}
+    {%- include "cookie.html" -%}
+
+    <script src="/js/site-config.js"></script>
+    <script src="/js/main.js"></script>
+  </body>
+</html>

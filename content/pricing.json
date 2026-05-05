@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "icon": "📱",
+      "name": "Výměna displeje (telefon)",
+      "description": "Originální nebo kvalitní náhradní díl",
+      "amount": "1 490",
+      "unit": "Kč"
+    },
+    {
+      "icon": "🔋",
+      "name": "Výměna baterie",
+      "description": "Telefon, tablet nebo notebook",
+      "amount": "690",
+      "unit": "Kč",
+      "featured": true,
+      "tag": "Nejčastější"
+    },
+    {
+      "icon": "🔌",
+      "name": "Nabíjecí konektor",
+      "description": "Oprava nebo výměna konektoru",
+      "amount": "790",
+      "unit": "Kč"
+    },
+    {
+      "icon": "⚙️",
+      "name": "Reinstalace systému",
+      "description": "Windows, macOS – včetně přenosu dat",
+      "amount": "990",
+      "unit": "Kč"
+    },
+    {
+      "icon": "🚀",
+      "name": "Vyčištění a zrychlení PC",
+      "description": "Optimalizace, odstranění virů",
+      "amount": "590",
+      "unit": "Kč"
+    },
+    {
+      "icon": "💾",
+      "name": "Záchrana dat",
+      "description": "Z disku, SSD, paměťové karty",
+      "amount": "990",
+      "unit": "Kč"
+    }
+  ],
+  "note": "<strong>Cena se může lišit</strong> podle modelu a rozsahu závady. Diagnostika je 350 Kč – při následné opravě ji nepočítáme."
+}

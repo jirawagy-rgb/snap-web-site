@@ -1,0 +1,31 @@
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <a href="/" class="logo">
+      <span class="logo-dot"></span>
+      SNAP
+    </a>
+    <nav class="nav-menu" id="navMenu" aria-label="Hlavní navigace">
+      <a href="/sluzby/" aria-current="{{ 'page' if pageId == 'sluzby' else 'false' }}">Služby</a>
+      <a href="/#cenik">Ceník</a>
+      <a href="/#o-mne">O mně</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/#kontakt">Kontakt</a>
+    </nav>
+    <div class="header-actions">
+      <a href="{{ business.phoneHref }}" class="header-phone" data-contact-link>
+        <span class="phone-icon">📞</span>
+        <span data-contact-display>{{ business.phoneDisplay }}</span>
+      </a>
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Otevřít menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="nav-toggle-bars"></span>
+      </button>
+    </div>
+  </div>
+</header>

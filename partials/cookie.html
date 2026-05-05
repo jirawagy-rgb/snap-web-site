@@ -1,0 +1,88 @@
+<!-- COOKIE BANNER -->
+<div
+  class="cookie-banner"
+  id="cookieBanner"
+  role="dialog"
+  aria-labelledby="cookieTitle"
+  aria-describedby="cookieDesc"
+>
+  <div class="cookie-banner-header">
+    <div class="cookie-banner-icon">🍪</div>
+    <h3 id="cookieTitle">Tahle stránka používá cookies</h3>
+  </div>
+  <p id="cookieDesc">
+    Používáme cookies, aby web fungoval správně a abychom mohli vylepšovat naše služby. Některé jsou
+    nezbytné, jiné si můžete vybrat sami. Více v
+    <a href="/zasady-osobnich-udaju/">Zásadách ochrany osobních údajů</a>.
+  </p>
+  <div class="cookie-banner-actions">
+    <button class="cookie-btn cookie-btn-reject" id="cookieRejectAllBtn">Odmítnout vše</button>
+    <button class="cookie-btn cookie-btn-settings" id="cookieOpenSettingsBtn">Nastavení</button>
+    <button class="cookie-btn cookie-btn-accept" id="cookieAcceptAllBtn">Přijmout vše</button>
+  </div>
+</div>
+
+<!-- COOKIE SETTINGS MODAL -->
+<div
+  class="cookie-modal"
+  id="cookieModal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="cookieModalTitle"
+>
+  <div class="cookie-modal-content">
+    <h2 id="cookieModalTitle">Nastavení cookies</h2>
+    <p>Zvolte, jaké cookies chcete povolit. Své rozhodnutí můžete kdykoli změnit.</p>
+
+    <div class="cookie-option">
+      <div class="cookie-option-header">
+        <div>
+          <div class="cookie-option-title">Nezbytné cookies</div>
+        </div>
+        <span class="cookie-required">Vždy aktivní</span>
+      </div>
+      <div class="cookie-option-desc">
+        Potřebné pro správné fungování webu (např. odeslání formuláře). Bez nich web nefunguje,
+        proto je nelze vypnout.
+      </div>
+    </div>
+
+    <div class="cookie-option">
+      <div class="cookie-option-header">
+        <div>
+          <div class="cookie-option-title">Analytické cookies</div>
+        </div>
+        <label class="cookie-toggle">
+          <input type="checkbox" id="cookieAnalytics" />
+          <span class="cookie-toggle-slider"></span>
+        </label>
+      </div>
+      <div class="cookie-option-desc">
+        Pomáhají nám rozumět, jak návštěvníci používají web (např. Google Analytics). Údaje jsou
+        anonymní.
+      </div>
+    </div>
+
+    <div class="cookie-option">
+      <div class="cookie-option-header">
+        <div>
+          <div class="cookie-option-title">Marketingové cookies</div>
+        </div>
+        <label class="cookie-toggle">
+          <input type="checkbox" id="cookieMarketing" />
+          <span class="cookie-toggle-slider"></span>
+        </label>
+      </div>
+      <div class="cookie-option-desc">
+        Slouží k zobrazování relevantní reklamy (např. Facebook Pixel, Google Ads).
+      </div>
+    </div>
+
+    <div class="cookie-modal-actions">
+      <button class="cookie-btn cookie-btn-reject" id="cookieRejectFromModalBtn">
+        Odmítnout vše
+      </button>
+      <button class="cookie-btn cookie-btn-accept" id="cookieSaveSettingsBtn">Uložit volbu</button>
+    </div>
+  </div>
+</div>

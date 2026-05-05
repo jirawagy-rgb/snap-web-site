@@ -1,0 +1,10 @@
+node_modules/
+_site/
+.git/
+
+.agents/
+.codex/
+
+.DS_Store
+*.log
+npm-debug.log*

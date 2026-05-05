@@ -1,0 +1,230 @@
+{
+  "hero": {
+    "eyebrow": "Služby SNAP",
+    "title": "Servis telefonů, tabletů, notebooků a PC v Novém Boru",
+    "description": "Pomůžeme s rozbitým displejem, pomalým počítačem, nefunkčním systémem i záchranou dat. Nejdřív zařízení prověříme, vysvětlíme závadu a cenu potvrdíme předem.",
+    "trust": ["Cena dopředu", "Diagnostika zdarma při opravě", "Návštěva po domluvě"],
+    "stats": [
+      {
+        "value": "6",
+        "label": "oblastí servisu"
+      },
+      {
+        "value": "7 dní",
+        "label": "dostupnost po domluvě"
+      },
+      {
+        "value": "350 Kč",
+        "label": "diagnostika bez opravy"
+      }
+    ]
+  },
+  "problems": [
+    {
+      "icon": "📱",
+      "title": "Telefon spadl a nejde ovládat",
+      "description": "Prasklý displej, nereagující dotyk, černá obrazovka nebo telefon po pádu. Nejdřív ověříme, jestli stačí výměna dílu a zda jsou data v pořádku."
+    },
+    {
+      "icon": "💻",
+      "title": "Notebook se nezapne",
+      "description": "Zařízení nereaguje, restartuje se, přehřívá se nebo zůstává na černé obrazovce. Zkontrolujeme napájení, disk, paměť i základní desku."
+    },
+    {
+      "icon": "🐌",
+      "title": "Počítač je pomalý nebo zavirovaný",
+      "description": "Dlouhý start systému, podivné hlášky, plný disk, pády aplikací nebo podezření na vir. Najdeme příčinu a navrhneme nejjednodušší opravu."
+    },
+    {
+      "icon": "💾",
+      "title": "Hrozí ztráta důležitých dat",
+      "description": "Fotky, práce, účetnictví nebo školní soubory jsou na disku, který se nechová normálně. Nejdřív řešíme bezpečnou kopii dat, až potom samotnou opravu."
+    }
+  ],
+  "solution": {
+    "eyebrow": "Řešení",
+    "title": "Nejdřív zjistíme příčinu, potom opravujeme",
+    "description": "U každého zařízení postupujeme stejně: krátký popis problému, diagnostika, srozumitelný návrh opravy a potvrzení ceny. Díky tomu víte, jestli se oprava vyplatí ještě předtím, než se pustíme do práce.",
+    "points": [
+      "Závadu vysvětlíme lidsky, bez zbytečného technického blábolu.",
+      "Opravu zahájíme až po odsouhlasení ceny a termínu.",
+      "Když oprava nedává ekonomický smysl, řekneme to rovnou."
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Cena předem",
+      "description": "Po diagnostice víte konkrétní cenu i varianty opravy. Žádné překvapení při předání."
+    },
+    {
+      "title": "Data pod kontrolou",
+      "description": "U oprav, kde hrozí ztráta dat, nejdřív řešíme zálohu nebo záchranu důležitých souborů."
+    },
+    {
+      "title": "Rychlá domluva",
+      "description": "Stačí zavolat nebo napsat. Návštěva probíhá po domluvě, aby byl čas na vaše zařízení."
+    },
+    {
+      "title": "Jeden člověk od začátku do konce",
+      "description": "Stejný člověk s vámi řeší převzetí, diagnostiku, opravu i předání zařízení."
+    },
+    {
+      "title": "Záruka na práci",
+      "description": "Na provedenou práci a použité díly poskytujeme záruku 6 měsíců."
+    },
+    {
+      "title": "Férové doporučení",
+      "description": "Když je výhodnější výměna zařízení nebo jiný postup, doporučíme ho místo drahé opravy."
+    }
+  ],
+  "cases": [
+    {
+      "title": "Telefon po pádu",
+      "description": "Nejdřív kontrolujeme displej, dotyk, baterii a konektory. Pokud jsou data v pořádku, navrhneme výměnu konkrétního dílu.",
+      "result": "Rychlé rozhodnutí, jestli se oprava vyplatí."
+    },
+    {
+      "title": "Notebook s důležitými soubory",
+      "description": "U nefunkčního notebooku nejdřív oddělíme opravu zařízení od záchrany dat, aby se zbytečně neriskovalo.",
+      "result": "Data mají prioritu před reinstalací systému."
+    },
+    {
+      "title": "Pomalý počítač",
+      "description": "Zkontrolujeme stav disku, viry, start systému a možnosti upgradu. Často stačí kombinace čištění, SSD a údržby.",
+      "result": "Smysluplný upgrade místo nákupu nového PC."
+    }
+  ],
+  "proof": [
+    {
+      "value": "6+",
+      "label": "let zkušeností"
+    },
+    {
+      "value": "1 000+",
+      "label": "opravených zařízení"
+    },
+    {
+      "value": "7/7",
+      "label": "domluva po telefonu"
+    },
+    {
+      "value": "6 měsíců",
+      "label": "záruka na práci"
+    }
+  ],
+  "about": {
+    "eyebrow": "Kdo zařízení opraví",
+    "title": "Za SNAPem stojí Jiří, který řeší zakázku osobně",
+    "paragraphs": [
+      "U servisu je důvěra stejně důležitá jako technika. Proto od začátku víte, s kým mluvíte, kdo zařízení převezme a kdo vám vysvětlí výsledek diagnostiky.",
+      "Nejde o anonymní příjem a předávání mezi odděleními. V SNAPu řešíte opravu přímo s člověkem, který zařízení viděl, rozumí závadě a umí vám říct, co dává smysl."
+    ],
+    "quote": "Moje pravidlo je jednoduché: zacházím s vaším zařízením tak, jako by bylo moje vlastní."
+  },
+  "reviews": [
+    {
+      "quote": "Telefon mi spadl ráno, odpoledne jsem věděla cenu i termín. Oceňuji hlavně rychlou domluvu.",
+      "initials": "JN",
+      "author": "Jana N.",
+      "meta": "Nový Bor"
+    },
+    {
+      "quote": "Notebook se nezapnul a měl jsem v něm práci. Nejdřív řešili data, až potom samotnou opravu.",
+      "initials": "PK",
+      "author": "Petr K.",
+      "meta": "Česká Lípa"
+    },
+    {
+      "quote": "Po vyčištění a výměně disku jede počítač znatelně rychleji. Všechno mi vysvětlili normálně lidsky.",
+      "initials": "MS",
+      "author": "Michal S.",
+      "meta": "Nový Bor"
+    }
+  ],
+  "items": [
+    {
+      "id": "diagnostika",
+      "icon": "🔍",
+      "title": "Diagnostika",
+      "description": "Zjistíme příčinu závady a řekneme, co dává smysl opravit. Při následné opravě diagnostiku neúčtujeme.",
+      "points": [
+        "kontrola hardwaru i softwaru",
+        "srozumitelný popis závady",
+        "odhad ceny a termínu předem"
+      ]
+    },
+    {
+      "id": "opravy-telefonu-tabletu",
+      "icon": "📱",
+      "title": "Opravy telefonů a tabletů",
+      "description": "Řešíme prasklé displeje, baterie, nabíjecí konektory, tlačítka a další běžné závady mobilních zařízení.",
+      "points": [
+        "výměna displeje nebo dotyku",
+        "výměna baterie a konektorů",
+        "kontrola po pádu nebo polití"
+      ]
+    },
+    {
+      "id": "servis-notebooku-pc",
+      "icon": "💻",
+      "title": "Servis notebooků a PC",
+      "description": "Opravíme notebook nebo stolní počítač, který se nezapíná, přehřívá, zpomaluje nebo má vadný díl.",
+      "points": [
+        "výměna disků, RAM a klávesnic",
+        "čištění a řešení přehřívání",
+        "diagnostika základních desek a napájení"
+      ]
+    },
+    {
+      "id": "software-chyby",
+      "icon": "⚙️",
+      "title": "Software a chyby systému",
+      "description": "Najdeme příčinu pádů, modrých obrazovek, virů, nefunkčních aplikací nebo problémů po aktualizaci.",
+      "points": [
+        "odstranění virů a škodlivého softwaru",
+        "oprava chyb Windows, macOS a Linuxu",
+        "nastavení aplikací, ovladačů a účtů"
+      ]
+    },
+    {
+      "id": "instalace-os-optimalizace",
+      "icon": "🚀",
+      "title": "Instalace OS a zrychlení",
+      "description": "Připravíme čistý systém, přeneseme data a zrychlíme starší počítač vhodným upgradem nebo údržbou.",
+      "points": [
+        "čistá instalace systému",
+        "přenos dat ze starého zařízení",
+        "upgrade SSD, RAM a optimalizace startu"
+      ]
+    },
+    {
+      "id": "zachrana-dat",
+      "icon": "💾",
+      "title": "Záchrana dat",
+      "description": "Pomůžeme s obnovou pracovních souborů, fotek nebo účetnictví z poškozených disků, SSD, flash disků a karet.",
+      "points": [
+        "obnova dat z nefunkčních zařízení",
+        "kopie důležitých souborů před opravou",
+        "doporučení bezpečného zálohování"
+      ]
+    }
+  ],
+  "process": [
+    {
+      "title": "Ozvete se",
+      "description": "Zavoláte nebo vyplníte poptávku a krátce popíšete zařízení i závadu."
+    },
+    {
+      "title": "Prověříme závadu",
+      "description": "Zařízení zkontrolujeme, vysvětlíme možnosti opravy a potvrdíme cenu."
+    },
+    {
+      "title": "Opravíme a předáme",
+      "description": "Po odsouhlasení opravu dokončíme a zařízení předáme zpět po domluvě."
+    }
+  ],
+  "cta": {
+    "title": "Nejste si jistí, co přesně potřebujete?",
+    "description": "Stačí popsat, co zařízení dělá. Podle příznaků navrhneme nejbližší další krok a cenu potvrdíme předem."
+  }
+}
