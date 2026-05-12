@@ -268,7 +268,7 @@ if (form && formContent && formSuccess) {
         submitButton.disabled = false;
       }
       if (submitLabel) {
-        submitLabel.textContent = originalLabel || 'Odeslat poptávku →';
+        submitLabel.textContent = originalLabel || 'Odeslat poptávku';
       }
     }
   });

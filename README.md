@@ -1,6 +1,6 @@
 # SNAP servis website
 
-Static website for SNAP servis built with Eleventy.
+Static website for SNAP servis built with Eleventy and Tailwind CSS.
 
 ## Development
 
@@ -8,6 +8,9 @@ Static website for SNAP servis built with Eleventy.
 npm install
 npm run dev
 ```
+
+`npm run dev` runs Tailwind in watch mode alongside the Eleventy development
+server.
 
 ## Build
 

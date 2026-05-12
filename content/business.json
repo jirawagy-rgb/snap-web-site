@@ -4,7 +4,7 @@
   "description": "Servis telefonů, tabletů, notebooků a PC v Novém Boru. Diagnostika, opravy hardwaru, software, záchrana dat.",
   "url": "https://www.snap-servis.cz/",
   "image": "https://www.snap-servis.cz/og-image.png",
-  "portraitImage": "",
+  "portraitImage": "/images/jiri-portrait.png",
   "phoneDisplay": "722 190 905",
   "phoneHref": "tel:+420722190905",
   "phoneSchema": "+420722190905",

@@ -1,3 +1,6 @@
+---
+pageId: home
+---
 <!doctype html>
 <html lang="cs">
   <head>
@@ -16,7 +19,7 @@
     />
     <meta name="author" content="Jiří – SNAP Servis telefonů a PC" />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#FF5A36" />
+    <meta name="theme-color" content="#175C62" />
     <link rel="canonical" href="https://www.snap-servis.cz/" />
 
     <!-- Open Graph (Facebook, LinkedIn) -->
@@ -105,71 +108,61 @@
       href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Bricolage+Grotesque:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/tokens.css" />
-    <link rel="stylesheet" href="css/base.css" />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/utilities.css" />
-    <link rel="stylesheet" href="css/accessibility.css" />
+    <link rel="stylesheet" href="{{ '/css/site.css' | url }}" />
   </head>
   <body>
     {%- include "header.html" -%}
 
     <!-- HERO -->
     <section class="hero">
-      <div class="hero-blob blob-1"></div>
-      <div class="hero-blob blob-2"></div>
       <div class="container">
         <div class="hero-grid">
           <div class="hero-content">
             <div class="hero-badge">
-              <span class="hero-badge-dot"></span>
-              Servis v Novém Boru · Otevřeno
+              <span class="hero-badge-dot" aria-hidden="true"></span>
+              Servis v Novém Boru
               <span class="open-pill">
-                <span class="open-pill-dot"></span>
-                7 dní v týdnu · 8–20 h
+                <span class="open-pill-dot" aria-hidden="true"></span>
+                7 dní v týdnu · 8-20 h
               </span>
             </div>
             <h1>
-              Rozbitý telefon?<br />
-              <span class="highlight">Žádný stres.</span>
+              Oprava telefonu, notebooku i PC bez nejistoty.
             </h1>
             <p class="hero-subtitle">
-              Servis telefonů, tabletů, notebooků a počítačů –
-              <strong>rychle, férově a srozumitelně</strong>. Cenu řekneme dopředu, opravíme co
-              nejdřív.
+              Osobní servis techniky v Novém Boru. Nejdřív zařízení prověříme, vysvětlíme závadu a
+              cenu potvrdíme <strong>před začátkem opravy</strong>.
             </p>
             <div class="hero-cta">
               <a href="{{ business.phoneHref }}" class="btn btn-primary" data-contact-link>
-                <span>📞</span> Zavolejte <span data-contact-display>{{ business.phoneDisplay }}</span>
+                Zavolat <span data-contact-display>{{ business.phoneDisplay }}</span>
               </a>
-              <a href="#kontakt" class="btn btn-secondary"> Nezávazná poptávka → </a>
+              <a href="#kontakt" class="btn btn-secondary">Poslat nezávaznou poptávku</a>
             </div>
             <div class="hero-trust">
-              <div class="hero-trust-item">Cena dopředu</div>
-              <div class="hero-trust-item">Diagnostika zdarma při opravě</div>
-              <div class="hero-trust-item">Oprava klidně dnes</div>
+              <div class="hero-trust-item">
+                <strong>Cena předem</strong>
+                <span>Opravu spustíme až po odsouhlasení.</span>
+              </div>
+              <div class="hero-trust-item">
+                <strong>Diagnostika</strong>
+                <span>Při následné opravě ji neúčtujeme.</span>
+              </div>
+              <div class="hero-trust-item">
+                <strong>Domluva po telefonu</strong>
+                <span>Návštěva probíhá po předchozí domluvě.</span>
+              </div>
             </div>
           </div>
 
-          <div class="hero-illustration">
-            <div class="floating-icon fi-1">💻</div>
-            <div class="floating-icon fi-2">⚡</div>
-            <div class="floating-icon fi-3">🔧</div>
-            <div class="phone-illustration">
-              <div class="phone-notch"></div>
-              <div class="phone-screen">
-                📱
-                <span class="crack-line crack-1"></span>
-                <span class="crack-line crack-2"></span>
-                <span class="crack-line crack-3"></span>
-                <span class="crack-line crack-4"></span>
-              </div>
-              <div class="bandage">
-                <span class="bandage-dot"></span>
-                <span class="bandage-dot"></span>
-                <span class="bandage-dot"></span>
-                <span class="bandage-dot"></span>
-              </div>
+          <div class="hero-media fade-up">
+            <img
+              src="{{ '/images/hero-repair-workbench.png' | url }}"
+              alt="Otevřený telefon na servisní podložce v čisté opravárenské dílně"
+            />
+            <div class="hero-media-card">
+              <span>Typicky řešíme</span>
+              <strong>displeje, baterie, konektory, software a data</strong>
             </div>
           </div>
         </div>
@@ -186,31 +179,31 @@
         </div>
         <div class="scenarios-grid">
           <div class="scenario-card fade-up">
-            <span class="scenario-emoji">📱💥</span>
-            <h3>„Spadl mi telefon a displej je v háji."</h3>
+            <span class="scenario-emoji">01</span>
+            <h3>Telefon spadl a displej nereaguje</h3>
             <p>
               Prasklý displej, nereagující dotyk, černá obrazovka. Většinu telefonů opravíme do 24
               hodin – často ještě tentýž den.
             </p>
-            <a href="#kontakt" class="scenario-link">Chci opravit telefon →</a>
+            <a href="#kontakt" class="scenario-link">Chci opravit telefon</a>
           </div>
           <div class="scenario-card fade-up">
-            <span class="scenario-emoji">💻⚠️</span>
-            <h3>„Notebook se nezapne a mám tam práci."</h3>
+            <span class="scenario-emoji">02</span>
+            <h3>Notebook se nezapne a jsou v něm data</h3>
             <p>
               Žádná panika. Provedeme diagnostiku, řekneme, co se děje, a hlavně – uděláme všechno
               pro záchranu vašich dat.
             </p>
-            <a href="#kontakt" class="scenario-link">Potřebuju zachránit data →</a>
+            <a href="#kontakt" class="scenario-link">Potřebuji zachránit data</a>
           </div>
           <div class="scenario-card fade-up">
-            <span class="scenario-emoji">🐌💾</span>
-            <h3>„Počítač jede pomalu, asi tam mám virus."</h3>
+            <span class="scenario-emoji">03</span>
+            <h3>Počítač je pomalý nebo se chová divně</h3>
             <p>
               Pomalý systém, podivné chování, plný disk? Vyčistíme, optimalizujeme, případně
               přeinstalujeme – aby zase frčel.
             </p>
-            <a href="#kontakt" class="scenario-link">Chci rychlejší PC →</a>
+            <a href="#kontakt" class="scenario-link">Chci rychlejší PC</a>
           </div>
         </div>
       </div>
@@ -230,14 +223,14 @@
         <div class="services-grid">
           {% for item in services.items %}
             <div class="service-card fade-up">
-              <div class="service-icon">{{ item.icon }}</div>
+              <div class="service-icon">{{ loop.index }}</div>
               <h3>{{ item.title }}</h3>
               <p>{{ item.description }}</p>
             </div>
           {% endfor %}
         </div>
         <div class="services-cta fade-up">
-          <a href="/sluzby/" class="btn btn-secondary">Zobrazit všechny služby →</a>
+          <a href="{{ '/sluzby/' | url }}" class="btn btn-secondary">Zobrazit všechny služby</a>
         </div>
       </div>
     </section>
@@ -258,7 +251,7 @@
               {% if item.tag %}
                 <span class="price-tag">{{ item.tag }}</span>
               {% endif %}
-              <span class="price-icon">{{ item.icon }}</span>
+              <span class="price-icon">{{ loop.index }}</span>
               <div class="price-name">{{ item.name }}</div>
               <div class="price-desc">{{ item.description }}</div>
               <div class="price-amount">
@@ -273,7 +266,7 @@
         <div class="pricing-note fade-up">
           <p>{{ pricing.note | safe }}</p>
           <a href="{{ business.phoneHref }}" class="btn btn-primary" data-contact-link>
-            📞 Zjistit přesnou cenu
+            Zjistit přesnou cenu
           </a>
         </div>
       </div>
@@ -292,25 +285,31 @@
         </div>
         <div class="why-grid">
           <div class="why-card fade-up">
-            <span class="why-emoji">💸</span>
+            <span class="why-emoji">01</span>
             <h3>Cena dopředu</h3>
             <p>Po diagnostice řekneme přesnou cenu. Žádné dořešování za pochodu.</p>
           </div>
           <div class="why-card fade-up">
-            <span class="why-emoji">⚡</span>
+            <span class="why-emoji">02</span>
             <h3>Rychlá oprava</h3>
             <p>Většinu běžných závad zvládneme do 24 hodin, často ještě tentýž den.</p>
           </div>
           <div class="why-card fade-up">
-            <span class="why-emoji">📍</span>
+            <span class="why-emoji">03</span>
             <h3>Lokálně v Novém Boru</h3>
             <p>Nikam neposílejte, donesete osobně, vyřešíme tváří v tvář.</p>
           </div>
           <div class="why-card fade-up">
-            <span class="why-emoji">🤝</span>
+            <span class="why-emoji">04</span>
             <h3>Bez technického blábolu</h3>
             <p>Vysvětlíme vše lidsky a doporučíme nejvýhodnější řešení.</p>
           </div>
+        </div>
+        <div class="support-visual fade-up">
+          <img
+            src="{{ '/images/service-devices.png' | url }}"
+            alt="Připravené zařízení a nástroje pro servis telefonů, tabletů a notebooků"
+          />
         </div>
       </div>
     </section>
@@ -320,9 +319,7 @@
       <div class="container">
         <div class="about-grid">
           <div class="about-portrait fade-up">
-            <div class="portrait-tools tool-1">🔧</div>
             <div class="portrait-frame">
-              <!-- 📸 Fotku majitele lze doplnit do content/business.json jako portraitImage. -->
               {% if business.portraitImage %}
                 <img
                   class="portrait-photo"
@@ -331,12 +328,10 @@
                 />
               {% endif %}
               <div class="portrait-placeholder">
-                <div class="portrait-placeholder-emoji">👨‍🔧</div>
-                <div class="portrait-placeholder-hint">📸 Zde bude foto Jirky</div>
+                <div class="portrait-placeholder-hint">Foto majitele lze doplnit</div>
               </div>
               <div class="portrait-name-tag">Jirka · SNAP Nový Bor</div>
             </div>
-            <div class="portrait-tools tool-2">🔍</div>
           </div>
 
           <div class="about-content fade-up">
@@ -384,9 +379,9 @@
 
             <div class="about-cta">
               <a href="{{ business.phoneHref }}" class="btn btn-primary" data-contact-link>
-                📞 Zavolejte mi
+                Zavolejte mi
               </a>
-              <a href="#kontakt" class="btn btn-secondary">Napište přes formulář →</a>
+              <a href="#kontakt" class="btn btn-secondary">Napište přes formulář</a>
             </div>
           </div>
         </div>
@@ -434,7 +429,7 @@
         </div>
         <div class="testimonials-grid">
           <div class="testimonial-card fade-up">
-            <div class="stars">★★★★★</div>
+            <div class="stars" aria-label="Hodnocení 5 z 5">5/5</div>
             <blockquote>
               „Telefon mi spadl ráno, v poledne jsem ho měla zpátky s novým displejem. Cena přesně
               jak řekli, žádné překvapení."
@@ -448,7 +443,7 @@
             </div>
           </div>
           <div class="testimonial-card fade-up">
-            <div class="stars">★★★★★</div>
+            <div class="stars" aria-label="Hodnocení 5 z 5">5/5</div>
             <blockquote>
               „Notebook s firemní účetní data se mi nezapnul. Kluci v SNAPu zachránili všechno –
               fakt profesionálové."
@@ -462,7 +457,7 @@
             </div>
           </div>
           <div class="testimonial-card fade-up">
-            <div class="stars">★★★★★</div>
+            <div class="stars" aria-label="Hodnocení 5 z 5">5/5</div>
             <blockquote>
               „Konečně někdo, kdo to vysvětlí lidsky a neodírá. Vyčistili mi PC a jede líp než rok
               zpátky."
@@ -489,20 +484,23 @@
         </div>
         <div class="faq-list">
           {% for item in faq %}
-            <div class="faq-item fade-up">
-              <button class="faq-question" aria-expanded="false">
-                <span>{{ item.question }}</span>
-                <span class="faq-toggle" aria-hidden="true">+</span>
-              </button>
-              <div class="faq-answer">
-                <div class="faq-answer-inner">{{ item.answer | safe }}</div>
+            {% if loop.index <= 3 %}
+              <div class="faq-item fade-up">
+                <button class="faq-question" aria-expanded="false">
+                  <span>{{ item.question }}</span>
+                  <span class="faq-toggle" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer">
+                  <div class="faq-answer-inner">{{ item.answer | safe }}</div>
+                </div>
               </div>
-            </div>
+            {% endif %}
           {% endfor %}
         </div>
         <p class="faq-cta fade-up">
-          Něco vám tu chybí? <a href="{{ business.phoneHref }}" data-contact-link>Zavolejte nám</a> nebo využijte
-          <a href="#kontakt">formulář níže</a>.
+          <a href="{{ '/faq/' | url }}">Zobrazit všechny dotazy</a> · Něco vám tu chybí?
+          <a href="{{ '/kontakt/' | url }}">Napište nám</a> nebo
+          <a href="{{ business.phoneHref }}" data-contact-link>zavolejte</a>.
         </p>
       </div>
     </section>
@@ -527,18 +525,18 @@
               >
               <div class="contact-direct-note">
                 <span data-opening-hours>{{ business.openingHoursLabel }}</span><br /><strong
-                  >⚠️ Návštěvy pouze po předchozí domluvě</strong
+                  >Návštěvy pouze po předchozí domluvě</strong
                 >
               </div>
             </div>
 
             <div class="contact-meta">
               <div class="contact-meta-item">
-                <span class="contact-meta-icon">📍</span>
+                <span class="contact-meta-icon">A</span>
                 <div><strong>{{ business.name }}</strong><span data-address>{{ business.addressDisplay }}</span></div>
               </div>
               <div class="contact-meta-item">
-                <span class="contact-meta-icon">🕒</span>
+                <span class="contact-meta-icon">H</span>
                 <div><strong>Otvírací doba</strong>{{ business.openingHoursContactLabel }}</div>
               </div>
             </div>
@@ -623,7 +621,7 @@
                 </div>
 
                 <button type="button" class="btn btn-primary btn-submit" id="contactSubmitBtn">
-                  <span id="contactSubmitLabel">Odeslat poptávku →</span>
+                  <span id="contactSubmitLabel">Odeslat poptávku</span>
                 </button>
                 <p class="form-privacy">
                   Odesláním souhlasíte se zpracováním údajů pro zaslání odpovědi.
@@ -655,7 +653,7 @@
               rel="noopener"
               class="map-directions"
             >
-              🧭 Navigovat
+              Navigovat
             </a>
           </div>
           <div class="map-frame">
@@ -679,7 +677,7 @@
 
     {%- include "cookie.html" -%}
 
-    <script src="js/site-config.js"></script>
-    <script src="js/main.js"></script>
+    <script src="{{ '/js/site-config.js' | url }}"></script>
+    <script src="{{ '/js/main.js' | url }}"></script>
   </body>
 </html>

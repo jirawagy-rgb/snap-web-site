@@ -1,20 +1,36 @@
 <!-- HEADER -->
 <header class="header">
   <div class="header-inner">
-    <a href="/" class="logo">
-      <span class="logo-dot"></span>
-      SNAP
+    <a href="{{ '/' | url }}" class="logo">
+      <span class="logo-mark">S</span>
+      <span>
+        SNAP
+        <small>servis techniky</small>
+      </span>
     </a>
     <nav class="nav-menu" id="navMenu" aria-label="Hlavní navigace">
-      <a href="/sluzby/" aria-current="{{ 'page' if pageId == 'sluzby' else 'false' }}">Služby</a>
-      <a href="/#cenik">Ceník</a>
-      <a href="/#o-mne">O mně</a>
-      <a href="/#faq">FAQ</a>
-      <a href="/#kontakt">Kontakt</a>
+      <a href="{{ '/' | url }}" aria-current="{{ 'page' if pageId == 'home' else 'false' }}"
+        >Úvod</a
+      >
+      <a
+        href="{{ '/sluzby/' | url }}"
+        aria-current="{{ 'page' if pageId == 'sluzby' else 'false' }}"
+        >Služby</a
+      >
+      <a href="{{ '/' | url }}#cenik">Ceník</a>
+      <a href="{{ '/' | url }}#o-mne">O mně</a>
+      <a href="{{ '/faq/' | url }}" aria-current="{{ 'page' if pageId == 'faq' else 'false' }}"
+        >FAQ</a
+      >
+      <a
+        href="{{ '/kontakt/' | url }}"
+        aria-current="{{ 'page' if pageId == 'kontakt' else 'false' }}"
+        >Kontakt</a
+      >
     </nav>
     <div class="header-actions">
       <a href="{{ business.phoneHref }}" class="header-phone" data-contact-link>
-        <span class="phone-icon">📞</span>
+        <span class="phone-icon" aria-hidden="true"></span>
         <span data-contact-display>{{ business.phoneDisplay }}</span>
       </a>
       <button

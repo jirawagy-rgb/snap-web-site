@@ -3,31 +3,39 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="/" class="logo"><span class="logo-dot"></span>SNAP</a>
+        <a href="{{ '/' | url }}" class="logo">
+          <span class="logo-mark">S</span>
+          <span>
+            SNAP
+            <small>servis techniky</small>
+          </span>
+        </a>
         <p>Servis telefonů, tabletů, notebooků a PC v Novém Boru. Rychle, férově a srozumitelně.</p>
       </div>
       <div>
         <h4>Služby</h4>
         <ul>
-          <li><a href="/sluzby/#opravy-telefonu-tabletu">Opravy telefonů</a></li>
-          <li><a href="/sluzby/#servis-notebooku-pc">Opravy notebooků</a></li>
-          <li><a href="/sluzby/#servis-notebooku-pc">Servis PC</a></li>
-          <li><a href="/sluzby/#zachrana-dat">Záchrana dat</a></li>
-          <li><a href="/#cenik">Ceník</a></li>
+          <li><a href="{{ '/sluzby/' | url }}#opravy-telefonu-tabletu">Opravy telefonů</a></li>
+          <li><a href="{{ '/sluzby/' | url }}#servis-notebooku-pc">Opravy notebooků</a></li>
+          <li><a href="{{ '/sluzby/' | url }}#servis-notebooku-pc">Servis PC</a></li>
+          <li><a href="{{ '/sluzby/' | url }}#zachrana-dat">Záchrana dat</a></li>
+          <li><a href="{{ '/' | url }}#cenik">Ceník</a></li>
+          <li><a href="{{ '/faq/' | url }}">FAQ</a></li>
         </ul>
       </div>
       <div>
         <h4>Kontakt</h4>
         <ul>
+          <li><a href="{{ '/kontakt/' | url }}">Kontakt a poptávka</a></li>
           <li>
             <a href="{{ business.phoneHref }}" data-contact-link
-              >📞 <span data-contact-display>{{ business.phoneDisplay }}</span></a
+              >Telefon: <span data-contact-display>{{ business.phoneDisplay }}</span></a
             >
           </li>
-          <li>📍 <span data-address>{{ business.addressDisplay }}</span></li>
-          <li>🕒 <span data-opening-hours>{{ business.openingHoursLabel }}</span></li>
-          <li><a href="/zasady-osobnich-udaju/">Zásady ochrany osobních údajů</a></li>
-          <li><a href="#" id="cookieSettingsLink">🍪 Nastavení cookies</a></li>
+          <li>Adresa: <span data-address>{{ business.addressDisplay }}</span></li>
+          <li>Otevřeno: <span data-opening-hours>{{ business.openingHoursLabel }}</span></li>
+          <li><a href="{{ '/zasady-osobnich-udaju/' | url }}">Zásady ochrany osobních údajů</a></li>
+          <li><a href="#" id="cookieSettingsLink">Nastavení cookies</a></li>
         </ul>
       </div>
     </div>

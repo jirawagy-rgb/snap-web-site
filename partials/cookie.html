@@ -7,13 +7,13 @@
   aria-describedby="cookieDesc"
 >
   <div class="cookie-banner-header">
-    <div class="cookie-banner-icon">🍪</div>
+    <div class="cookie-banner-icon" aria-hidden="true">i</div>
     <h3 id="cookieTitle">Tahle stránka používá cookies</h3>
   </div>
   <p id="cookieDesc">
     Používáme cookies, aby web fungoval správně a abychom mohli vylepšovat naše služby. Některé jsou
     nezbytné, jiné si můžete vybrat sami. Více v
-    <a href="/zasady-osobnich-udaju/">Zásadách ochrany osobních údajů</a>.
+    <a href="{{ '/zasady-osobnich-udaju/' | url }}">Zásadách ochrany osobních údajů</a>.
   </p>
   <div class="cookie-banner-actions">
     <button class="cookie-btn cookie-btn-reject" id="cookieRejectAllBtn">Odmítnout vše</button>

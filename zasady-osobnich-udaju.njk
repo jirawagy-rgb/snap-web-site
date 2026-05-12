@@ -13,7 +13,7 @@ pageId: privacy
       content="Informace o zpracování osobních údajů a cookies na webu SNAP servisu v Novém Boru."
     />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#FF5A36" />
+    <meta name="theme-color" content="#175C62" />
     <link rel="canonical" href="{{ business.url }}zasady-osobnich-udaju/" />
     <link
       rel="icon"
@@ -26,11 +26,7 @@ pageId: privacy
       href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Bricolage+Grotesque:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/tokens.css" />
-    <link rel="stylesheet" href="/css/base.css" />
-    <link rel="stylesheet" href="/css/style.css" />
-    <link rel="stylesheet" href="/css/utilities.css" />
-    <link rel="stylesheet" href="/css/accessibility.css" />
+    <link rel="stylesheet" href="{{ '/css/site.css' | url }}" />
   </head>
   <body>
     {%- include "header.html" -%}
@@ -39,7 +35,7 @@ pageId: privacy
       <section class="service-page-hero policy-hero">
         <div class="container">
           <nav class="breadcrumbs" aria-label="Drobečková navigace">
-            <a href="/">Úvod</a>
+            <a href="{{ '/' | url }}">Úvod</a>
             <span aria-hidden="true">/</span>
             <span>Zásady ochrany osobních údajů</span>
           </nav>
@@ -113,7 +109,7 @@ pageId: privacy
     {%- include "floating-actions.html" -%}
     {%- include "cookie.html" -%}
 
-    <script src="/js/site-config.js"></script>
-    <script src="/js/main.js"></script>
+    <script src="{{ '/js/site-config.js' | url }}"></script>
+    <script src="{{ '/js/main.js' | url }}"></script>
   </body>
 </html>

@@ -19,7 +19,7 @@ pageId: sluzby
     />
     <meta name="author" content="Jiří – SNAP Servis telefonů a PC" />
     <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#FF5A36" />
+    <meta name="theme-color" content="#175C62" />
     <link rel="canonical" href="{{ business.url }}sluzby/" />
 
     <meta property="og:type" content="website" />
@@ -79,11 +79,7 @@ pageId: sluzby
       href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Bricolage+Grotesque:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/tokens.css" />
-    <link rel="stylesheet" href="/css/base.css" />
-    <link rel="stylesheet" href="/css/style.css" />
-    <link rel="stylesheet" href="/css/utilities.css" />
-    <link rel="stylesheet" href="/css/accessibility.css" />
+    <link rel="stylesheet" href="{{ '/css/site.css' | url }}" />
   </head>
   <body>
     {%- include "header.html" -%}
@@ -92,7 +88,7 @@ pageId: sluzby
       <section class="service-page-hero">
         <div class="container">
           <nav class="breadcrumbs" aria-label="Drobečková navigace">
-            <a href="/">Úvod</a>
+            <a href="{{ '/' | url }}">Úvod</a>
             <span aria-hidden="true">/</span>
             <span>Služby</span>
           </nav>
@@ -103,9 +99,9 @@ pageId: sluzby
               <p>{{ services.hero.description }}</p>
               <div class="hero-cta">
                 <a href="{{ business.phoneHref }}" class="btn btn-primary" data-contact-link>
-                  <span>📞</span> Zavolat <span data-contact-display>{{ business.phoneDisplay }}</span>
+                  Zavolat <span data-contact-display>{{ business.phoneDisplay }}</span>
                 </a>
-                <a href="/#kontakt" class="btn btn-secondary">Rychlá poptávka →</a>
+                <a href="{{ '/kontakt/' | url }}" class="btn btn-secondary">Rychlá poptávka</a>
               </div>
               <div class="hero-trust">
                 {% for item in services.hero.trust %}
@@ -115,18 +111,11 @@ pageId: sluzby
             </div>
 
             <div class="service-command-panel fade-up" aria-label="Rychlé shrnutí servisu">
-              <div class="service-command-topline">
-                <span>Rychlá diagnostika</span>
-                <strong>SNAP</strong>
-              </div>
-              <div class="service-device-stack" aria-hidden="true">
-                <div class="service-device service-device-phone">
-                  <span></span>
-                </div>
-                <div class="service-device service-device-laptop">
-                  <span></span>
-                </div>
-              </div>
+              <img
+                src="{{ '/images/service-devices.png' | url }}"
+                alt="Přehled servisovaných zařízení a nástrojů"
+                class="service-command-image"
+              />
               <div class="service-command-list">
                 {% for stat in services.hero.stats %}
                   <div>
@@ -153,7 +142,7 @@ pageId: sluzby
           <div class="service-problem-grid">
             {% for item in services.problems %}
               <article class="service-problem-card fade-up">
-                <span class="service-problem-icon">{{ item.icon }}</span>
+                <span class="service-problem-icon">{{ loop.index }}</span>
                 <h3>{{ item.title }}</h3>
                 <p>{{ item.description }}</p>
               </article>
@@ -196,7 +185,7 @@ pageId: sluzby
             {% for item in services.items %}
               <article class="service-detail-card fade-up" id="{{ item.id }}">
                 <div class="service-detail-header">
-                  <div class="service-icon">{{ item.icon }}</div>
+                  <div class="service-icon">{{ loop.index }}</div>
                   <h3>{{ item.title }}</h3>
                 </div>
                 <p>{{ item.description }}</p>
@@ -205,7 +194,7 @@ pageId: sluzby
                     <li>{{ point }}</li>
                   {% endfor %}
                 </ul>
-                <a href="/#kontakt" class="service-detail-link">Poptat tuto službu →</a>
+                <a href="{{ '/kontakt/' | url }}" class="service-detail-link">Poptat tuto službu</a>
               </article>
             {% endfor %}
           </div>
@@ -235,7 +224,6 @@ pageId: sluzby
         <div class="container">
           <div class="service-about-grid">
             <div class="about-portrait fade-up">
-              <div class="portrait-tools tool-1">🔧</div>
               <div class="portrait-frame">
                 {% if business.portraitImage %}
                   <img
@@ -245,12 +233,10 @@ pageId: sluzby
                   />
                 {% endif %}
                 <div class="portrait-placeholder">
-                  <div class="portrait-placeholder-emoji">👨‍🔧</div>
                   <div class="portrait-placeholder-hint">Jirka · SNAP Nový Bor</div>
                 </div>
                 <div class="portrait-name-tag">Jiří · osobní servis</div>
               </div>
-              <div class="portrait-tools tool-2">🔍</div>
             </div>
             <div class="service-about-copy fade-up">
               <span class="section-eyebrow">{{ services.about.eyebrow }}</span>
@@ -261,9 +247,9 @@ pageId: sluzby
               <blockquote>„{{ services.about.quote }}”</blockquote>
               <div class="hero-cta">
                 <a href="{{ business.phoneHref }}" class="btn btn-primary" data-contact-link>
-                  📞 Zavolat Jiřímu
+                  Zavolat Jiřímu
                 </a>
-                <a href="/#kontakt" class="btn btn-secondary">Poslat poptávku →</a>
+                <a href="{{ '/kontakt/' | url }}" class="btn btn-secondary">Poslat poptávku</a>
               </div>
             </div>
           </div>
@@ -299,7 +285,7 @@ pageId: sluzby
           <div class="testimonials-grid">
             {% for item in services.reviews %}
               <article class="testimonial-card fade-up">
-                <div class="stars">★★★★★</div>
+                <div class="stars" aria-label="Hodnocení 5 z 5">5/5</div>
                 <blockquote>„{{ item.quote }}”</blockquote>
                 <div class="testimonial-author">
                   <div class="author-avatar">{{ item.initials }}</div>
@@ -323,7 +309,7 @@ pageId: sluzby
           <div class="service-benefit-grid">
             {% for item in services.benefits %}
               <article class="service-benefit-card fade-up">
-                <span aria-hidden="true">✓</span>
+                <span aria-hidden="true">{{ loop.index }}</span>
                 <h3>{{ item.title }}</h3>
                 <p>{{ item.description }}</p>
               </article>
@@ -367,7 +353,7 @@ pageId: sluzby
                 {% if item.tag %}
                   <span class="price-tag">{{ item.tag }}</span>
                 {% endif %}
-                <span class="price-icon">{{ item.icon }}</span>
+                <span class="price-icon">{{ loop.index }}</span>
                 <div class="price-name">{{ item.name }}</div>
                 <div class="price-desc">{{ item.description }}</div>
                 <div class="price-amount">
@@ -381,7 +367,7 @@ pageId: sluzby
           <div class="pricing-note fade-up">
             <p>{{ pricing.note | safe }}</p>
             <a href="{{ business.phoneHref }}" class="btn btn-secondary" data-contact-link>
-              Ověřit cenu pro moje zařízení →
+              Ověřit cenu pro moje zařízení
             </a>
           </div>
         </div>
@@ -407,6 +393,10 @@ pageId: sluzby
               </div>
             {% endfor %}
           </div>
+          <p class="faq-cta fade-up">
+            Chcete si otázky projít samostatně?
+            <a href="{{ '/faq/' | url }}">Otevřít plnou FAQ stránku</a>.
+          </p>
         </div>
       </section>
 
@@ -420,9 +410,9 @@ pageId: sluzby
             </div>
             <div class="service-page-cta-actions">
               <a href="{{ business.phoneHref }}" class="btn btn-primary" data-contact-link>
-                📞 <span data-contact-display>{{ business.phoneDisplay }}</span>
+                <span data-contact-display>{{ business.phoneDisplay }}</span>
               </a>
-              <a href="/#kontakt" class="btn btn-secondary">Nezávazná poptávka →</a>
+              <a href="{{ '/kontakt/' | url }}" class="btn btn-secondary">Nezávazná poptávka</a>
             </div>
           </div>
         </div>
@@ -435,7 +425,7 @@ pageId: sluzby
 
     {%- include "cookie.html" -%}
 
-    <script src="/js/site-config.js"></script>
-    <script src="/js/main.js"></script>
+    <script src="{{ '/js/site-config.js' | url }}"></script>
+    <script src="{{ '/js/main.js' | url }}"></script>
   </body>
 </html>

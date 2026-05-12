@@ -15,20 +15,23 @@ Generated output is written to `_site/`, including `_site/index.html` and
 Nunjucks sources, partials, content JSON, CSS, and JS first, then keep any public
 artifact updates intentional.
 
-Styles are split under `css/`: `tokens.css` for design variables, `base.css` for
-reset/base rules, `style.css` for page components, `accessibility.css` for
-accessibility and reduced-motion rules, and `utilities.css` for shared helpers.
-Browser JavaScript lives in `js/`, with `main.js` handling interactions and
-`site-config.js` holding runtime configuration. `layouts/` is currently reserved
-for future shared wrappers. `frameworks/` contains PDF design/reference material.
-Project notes, smoke-test records, and planning documents are stored as Markdown
-files in the repository root.
+Styles are built with Tailwind CSS from `css/input.css` into the generated
+`css/site.css` bundle that Eleventy passes through to `_site/`. Keep Tailwind
+theme tokens, base rules, component utilities, accessibility rules, and
+JavaScript state hooks in `css/input.css`; do not edit generated `css/site.css`
+by hand. Browser JavaScript lives in `js/`, with `main.js` handling interactions
+and `site-config.js` holding runtime configuration. `layouts/` is currently
+reserved for future shared wrappers. `frameworks/` contains PDF
+design/reference material. Project notes, smoke-test records, and planning
+documents are stored as Markdown files in the repository root.
 
 ## Build, Test, and Development Commands
 
 - `npm install`: install development tooling from `package-lock.json`.
-- `npm run build`: build the static site with Eleventy into `_site/`.
-- `npm run dev`: run the Eleventy development server for local review.
+- `npm run build`: build Tailwind CSS, then build the static site with Eleventy into `_site/`.
+- `npm run dev`: run Tailwind in watch mode and the Eleventy development server for local review.
+- `npm run css:build`: compile `css/input.css` to `css/site.css`.
+- `npm run css:watch`: watch and compile Tailwind CSS during development.
 - `npm run format`: format HTML, CSS, JS, Markdown, and JSON with Prettier.
 - `npm run format:check`: verify formatting without changing files.
 - `npm run lint`: run JavaScript, CSS, and HTML linters.
@@ -48,10 +51,11 @@ JavaScript targets browser globals and ECMAScript 2022 using script-style files,
 not modules. Keep DOM IDs and data attributes descriptive, for example
 `contact-form`, `contactSubmitBtn`, and `data-contact-link`.
 
-Prefer CSS custom properties from `css/tokens.css` before introducing new
+Prefer Tailwind theme tokens in `css/input.css` before introducing new
 hard-coded values. Keep Eleventy template changes in `index.njk`, `sluzby.njk`,
-and `partials/`; keep editable Czech business/service/pricing/FAQ content in
-`content/*.json` when a section is already data-driven.
+standalone page templates, and `partials/`; keep editable Czech
+business/service/pricing/FAQ content in `content/*.json` when a section is
+already data-driven.
 
 ## Testing Guidelines
 
