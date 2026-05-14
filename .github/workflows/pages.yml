@@ -34,7 +34,7 @@ jobs:
 
       - name: Build site
         env:
-          ELEVENTY_PATH_PREFIX: /snap-servis-web/
+          ELEVENTY_PATH_PREFIX: /snap-web-site/
         run: npm run build
 
       - name: Configure Pages

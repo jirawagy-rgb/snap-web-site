@@ -1,0 +1,49 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ElectronicsStore",
+    "@id": "https://www.snap-servis.cz/#business",
+    "name": "{{ business.name }}",
+    "alternateName": "{{ business.shortName }}",
+    "description": "{{ business.description }}",
+    "image": "{{ business.image }}",
+    "url": "{{ business.url }}",
+    "telephone": "{{ business.phoneSchema }}",
+    "priceRange": "$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "{{ business.streetAddress }}",
+      "addressLocality": "{{ business.addressLocality }}",
+      "postalCode": "{{ business.postalCode }}",
+      "addressCountry": "{{ business.addressCountry }}"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": {{ business.latitude }},
+      "longitude": {{ business.longitude }}
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "{{ business.opens }}",
+        "closes": "{{ business.closes }}"
+      }
+    ],
+    "areaServed": [
+      { "@type": "City", "name": "Nový Bor" },
+      { "@type": "City", "name": "Česká Lípa" },
+      { "@type": "AdministrativeArea", "name": "Liberecký kraj" }
+    ],
+    "founder": { "@type": "Person", "name": "{{ business.founder }}" },
+    "sameAs": []
+  }
+</script>

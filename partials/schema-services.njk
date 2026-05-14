@@ -1,0 +1,23 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "{{ business.url }}sluzby/#services",
+    "name": "Servis telefonů, tabletů, notebooků a PC",
+    "description": "{{ services.hero.description }}",
+    "provider": {
+      "@type": "ElectronicsStore",
+      "@id": "{{ business.url }}#business",
+      "name": "{{ business.name }}",
+      "telephone": "{{ business.phoneSchema }}",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{ business.streetAddress }}",
+        "addressLocality": "{{ business.addressLocality }}",
+        "postalCode": "{{ business.postalCode }}",
+        "addressCountry": "{{ business.addressCountry }}"
+      }
+    },
+    "areaServed": "{{ business.addressLocality }}"
+  }
+</script>

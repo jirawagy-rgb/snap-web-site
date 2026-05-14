@@ -9,24 +9,26 @@
       </span>
     </a>
     <nav class="nav-menu" id="navMenu" aria-label="Hlavní navigace">
-      <a href="{{ '/' | url }}" aria-current="{{ 'page' if pageId == 'home' else 'false' }}"
-        >Úvod</a
-      >
-      <a
-        href="{{ '/sluzby/' | url }}"
-        aria-current="{{ 'page' if pageId == 'sluzby' else 'false' }}"
-        >Služby</a
-      >
+      {% if pageId == 'home' %}
+      <a href="{{ '/' | url }}" aria-current="page">Úvod</a>
+      {% else %}
+      <a href="{{ '/' | url }}">Úvod</a>
+      {% endif %} {% if pageId == 'sluzby' %}
+      <a href="{{ '/sluzby/' | url }}" aria-current="page">Služby</a>
+      {% else %}
+      <a href="{{ '/sluzby/' | url }}">Služby</a>
+      {% endif %}
       <a href="{{ '/' | url }}#cenik">Ceník</a>
       <a href="{{ '/' | url }}#o-mne">O mně</a>
-      <a href="{{ '/faq/' | url }}" aria-current="{{ 'page' if pageId == 'faq' else 'false' }}"
-        >FAQ</a
-      >
-      <a
-        href="{{ '/kontakt/' | url }}"
-        aria-current="{{ 'page' if pageId == 'kontakt' else 'false' }}"
-        >Kontakt</a
-      >
+      {% if pageId == 'faq' %}
+      <a href="{{ '/faq/' | url }}" aria-current="page">FAQ</a>
+      {% else %}
+      <a href="{{ '/faq/' | url }}">FAQ</a>
+      {% endif %} {% if pageId == 'kontakt' %}
+      <a href="{{ '/kontakt/' | url }}" aria-current="page">Kontakt</a>
+      {% else %}
+      <a href="{{ '/kontakt/' | url }}">Kontakt</a>
+      {% endif %}
     </nav>
     <div class="header-actions">
       <a href="{{ business.phoneHref }}" class="header-phone" data-contact-link>

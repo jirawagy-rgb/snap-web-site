@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    {% include "head.njk" %}
+  </head>
+  <body>
+    {% include "header.html" %}
+
+    {{ content | safe }}
+
+    {% include "footer.html" %}
+    {% include "floating-actions.html" %}
+    {% include "cookie.html" %}
+
+    <script src="{{ '/js/site-config.js' | url }}"></script>
+    <script src="{{ '/js/main.js' | url }}"></script>
+  </body>
+</html>

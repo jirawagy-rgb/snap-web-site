@@ -1,431 +1,350 @@
 ---
 permalink: /sluzby/
 pageId: sluzby
+layout: base.njk
+pageMetadata:
+  title: 'Služby servisu telefonů, tabletů, notebooků a PC | SNAP Nový Bor'
+  description: 'Detail služeb SNAP servisu v Novém Boru: diagnostika, opravy telefonů a tabletů, servis notebooků a PC, software, instalace OS, optimalizace a záchrana dat.'
+  keywords: 'služby SNAP servis, opravy telefonů Nový Bor, servis notebooků Nový Bor, oprava PC, záchrana dat, diagnostika zařízení'
+  canonicalPath: 'sluzby/'
+  ogTitle: 'Služby servisu telefonů, tabletů, notebooků a PC | SNAP Nový Bor'
+  ogDescription: 'Diagnostika, opravy hardwaru, software, instalace systému, optimalizace výkonu a záchrana dat v Novém Boru.'
+  twitterTitle: 'Služby SNAP servisu | Nový Bor'
+  twitterDescription: 'Kompletní servis telefonů, tabletů, notebooků a PC. Cenu řekneme předem.'
+schemaPartial: schema-services.njk
 ---
-<!doctype html>
-<html lang="cs">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Služby servisu telefonů, tabletů, notebooků a PC | SNAP Nový Bor</title>
 
-    <meta
-      name="description"
-      content="Detail služeb SNAP servisu v Novém Boru: diagnostika, opravy telefonů a tabletů, servis notebooků a PC, software, instalace OS, optimalizace a záchrana dat."
-    />
-    <meta
-      name="keywords"
-      content="služby SNAP servis, opravy telefonů Nový Bor, servis notebooků Nový Bor, oprava PC, záchrana dat, diagnostika zařízení"
-    />
-    <meta name="author" content="Jiří – SNAP Servis telefonů a PC" />
-    <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#175C62" />
-    <link rel="canonical" href="{{ business.url }}sluzby/" />
-
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="cs_CZ" />
-    <meta
-      property="og:title"
-      content="Služby servisu telefonů, tabletů, notebooků a PC | SNAP Nový Bor"
-    />
-    <meta
-      property="og:description"
-      content="Diagnostika, opravy hardwaru, software, instalace systému, optimalizace výkonu a záchrana dat v Novém Boru."
-    />
-    <meta property="og:site_name" content="SNAP – Servis telefonů a PC" />
-    <meta property="og:url" content="{{ business.url }}sluzby/" />
-    <meta property="og:image" content="{{ business.image }}" />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Služby SNAP servisu | Nový Bor" />
-    <meta
-      name="twitter:description"
-      content="Kompletní servis telefonů, tabletů, notebooků a PC. Cenu řekneme předem."
-    />
-
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230F1729%22/%3E%3Ccircle cx=%2250%22 cy=%2218%22 r=%227%22 fill=%22%23FF5A36%22/%3E%3Ctext x=%2250%25%22 y=%2258%25%22 font-family=%22Arial Black,sans-serif%22 font-size=%2240%22 font-weight=%22900%22 fill=%22%23FFF8F0%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3ES%3C/text%3E%3C/svg%3E"
-    />
-
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Service",
-        "@id": "{{ business.url }}sluzby/#services",
-        "name": "Servis telefonů, tabletů, notebooků a PC",
-        "description": "{{ services.hero.description }}",
-        "provider": {
-          "@type": "ElectronicsStore",
-          "@id": "{{ business.url }}#business",
-          "name": "{{ business.name }}",
-          "telephone": "{{ business.phoneSchema }}",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "{{ business.streetAddress }}",
-            "addressLocality": "{{ business.addressLocality }}",
-            "postalCode": "{{ business.postalCode }}",
-            "addressCountry": "{{ business.addressCountry }}"
-          }
-        },
-        "areaServed": "{{ business.addressLocality }}"
-      }
-    </script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Bricolage+Grotesque:wght@600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="{{ '/css/site.css' | url }}" />
-  </head>
-  <body>
-    {%- include "header.html" -%}
-
-    <main>
-      <section class="service-page-hero">
-        <div class="container">
-          <nav class="breadcrumbs" aria-label="Drobečková navigace">
-            <a href="{{ '/' | url }}">Úvod</a>
-            <span aria-hidden="true">/</span>
-            <span>Služby</span>
-          </nav>
-          <div class="service-page-hero-grid">
-            <div class="service-page-hero-content">
-              <span class="section-eyebrow">{{ services.hero.eyebrow }}</span>
-              <h1>{{ services.hero.title }}</h1>
-              <p>{{ services.hero.description }}</p>
-              <div class="hero-cta">
-                <a href="{{ business.phoneHref }}" class="btn btn-primary" data-contact-link>
-                  Zavolat <span data-contact-display>{{ business.phoneDisplay }}</span>
-                </a>
-                <a href="{{ '/kontakt/' | url }}" class="btn btn-secondary">Rychlá poptávka</a>
-              </div>
-              <div class="hero-trust">
-                {% for item in services.hero.trust %}
-                  <div class="hero-trust-item">{{ item }}</div>
-                {% endfor %}
-              </div>
-            </div>
-
-            <div class="service-command-panel fade-up" aria-label="Rychlé shrnutí servisu">
-              <img
-                src="{{ '/images/service-devices.png' | url }}"
-                alt="Přehled servisovaných zařízení a nástrojů"
-                class="service-command-image"
-              />
-              <div class="service-command-list">
-                {% for stat in services.hero.stats %}
-                  <div>
-                    <strong>{{ stat.value }}</strong>
-                    <span>{{ stat.label }}</span>
-                  </div>
-                {% endfor %}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="service-problems" id="problemy">
-        <div class="container">
-          <div class="section-header fade-up">
-            <span class="section-eyebrow">Je tohle váš problém?</span>
-            <h2>Známe situace, kdy technika přestane poslouchat v nejhorší chvíli</h2>
-            <p>
-              Nejdřív popíšeme problém tak, jak ho řešíte vy. Teprve potom vybíráme správný servisní
-              postup.
-            </p>
-          </div>
-          <div class="service-problem-grid">
-            {% for item in services.problems %}
-              <article class="service-problem-card fade-up">
-                <span class="service-problem-icon">{{ loop.index }}</span>
-                <h3>{{ item.title }}</h3>
-                <p>{{ item.description }}</p>
-              </article>
-            {% endfor %}
-          </div>
-        </div>
-      </section>
-
-      <section class="service-solution" id="reseni">
-        <div class="container">
-          <div class="service-solution-grid">
-            <div class="service-solution-copy fade-up">
-              <span class="section-eyebrow">{{ services.solution.eyebrow }}</span>
-              <h2>{{ services.solution.title }}</h2>
-              <p>{{ services.solution.description }}</p>
-            </div>
-            <div class="service-solution-points fade-up">
-              {% for point in services.solution.points %}
-                <div class="service-solution-point">
-                  <span aria-hidden="true">{{ loop.index }}</span>
-                  <p>{{ point }}</p>
-                </div>
-              {% endfor %}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="services service-page-list" id="prehled">
-        <div class="container">
-          <div class="section-header fade-up">
-            <span class="section-eyebrow">Zde je řešení na vaše problémy</span>
-            <h2>Vybereme servis podle závady, ne podle šablony</h2>
-            <p>
-              Každou opravu začínáme diagnostikou. Díky tomu víte, co je špatně, kolik to bude stát
-              a jestli se oprava vyplatí.
-            </p>
-          </div>
-          <div class="service-detail-grid">
-            {% for item in services.items %}
-              <article class="service-detail-card fade-up" id="{{ item.id }}">
-                <div class="service-detail-header">
-                  <div class="service-icon">{{ loop.index }}</div>
-                  <h3>{{ item.title }}</h3>
-                </div>
-                <p>{{ item.description }}</p>
-                <ul class="service-points">
-                  {% for point in item.points %}
-                    <li>{{ point }}</li>
-                  {% endfor %}
-                </ul>
-                <a href="{{ '/kontakt/' | url }}" class="service-detail-link">Poptat tuto službu</a>
-              </article>
-            {% endfor %}
-          </div>
-        </div>
-      </section>
-
-      <section class="service-proof" aria-labelledby="service-proof-heading">
-        <div class="container">
-          <div class="service-proof-grid">
-            <div class="fade-up">
-              <span class="section-eyebrow">Mluví za nás výsledky</span>
-              <h2 id="service-proof-heading">Servis stavíme na zkušenosti a jasné domluvě</h2>
-            </div>
-            <div class="service-proof-stats">
-              {% for item in services.proof %}
-                <div class="service-proof-stat fade-up">
-                  <strong>{{ item.value }}</strong>
-                  <span>{{ item.label }}</span>
-                </div>
-              {% endfor %}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="service-about">
-        <div class="container">
-          <div class="service-about-grid">
-            <div class="about-portrait fade-up">
-              <div class="portrait-frame">
-                {% if business.portraitImage %}
-                  <img
-                    class="portrait-photo"
-                    src="{{ business.portraitImage }}"
-                    alt="Jirka – majitel SNAP servisu telefonů a PC v Novém Boru"
-                  />
-                {% endif %}
-                <div class="portrait-placeholder">
-                  <div class="portrait-placeholder-hint">Jirka · SNAP Nový Bor</div>
-                </div>
-                <div class="portrait-name-tag">Jiří · osobní servis</div>
-              </div>
-            </div>
-            <div class="service-about-copy fade-up">
-              <span class="section-eyebrow">{{ services.about.eyebrow }}</span>
-              <h2>{{ services.about.title }}</h2>
-              {% for paragraph in services.about.paragraphs %}
-                <p>{{ paragraph }}</p>
-              {% endfor %}
-              <blockquote>„{{ services.about.quote }}”</blockquote>
-              <div class="hero-cta">
-                <a href="{{ business.phoneHref }}" class="btn btn-primary" data-contact-link>
-                  Zavolat Jiřímu
-                </a>
-                <a href="{{ '/kontakt/' | url }}" class="btn btn-secondary">Poslat poptávku</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="service-cases">
-        <div class="container">
-          <div class="section-header fade-up">
-            <span class="section-eyebrow">Příklady z praxe</span>
-            <h2>Typické situace, které řešíme nejčastěji</h2>
-            <p>Každý případ je jiný, ale princip zůstává stejný: nejdřív chránit data a peněženku.</p>
-          </div>
-          <div class="service-case-grid">
-            {% for item in services.cases %}
-              <article class="service-case-card fade-up">
-                <h3>{{ item.title }}</h3>
-                <p>{{ item.description }}</p>
-                <strong>{{ item.result }}</strong>
-              </article>
-            {% endfor %}
-          </div>
-        </div>
-      </section>
-
-      <section class="testimonials service-reviews">
-        <div class="container">
-          <div class="section-header fade-up">
-            <span class="section-eyebrow">Co říkají zákazníci</span>
-            <h2>Důvěra vzniká jasnou komunikací</h2>
-            <p>Oprava má být srozumitelná od prvního telefonátu po předání hotového zařízení.</p>
-          </div>
-          <div class="testimonials-grid">
-            {% for item in services.reviews %}
-              <article class="testimonial-card fade-up">
-                <div class="stars" aria-label="Hodnocení 5 z 5">5/5</div>
-                <blockquote>„{{ item.quote }}”</blockquote>
-                <div class="testimonial-author">
-                  <div class="author-avatar">{{ item.initials }}</div>
-                  <div class="author-info">
-                    <strong>{{ item.author }}</strong>
-                    <span>{{ item.meta }}</span>
-                  </div>
-                </div>
-              </article>
-            {% endfor %}
-          </div>
-        </div>
-      </section>
-
-      <section class="service-benefits">
-        <div class="container">
-          <div class="section-header fade-up">
-            <span class="section-eyebrow">Co službou získáte</span>
-            <h2>Nejde jen o výměnu dílu. Jde o klid, cenu předem a funkční zařízení</h2>
-          </div>
-          <div class="service-benefit-grid">
-            {% for item in services.benefits %}
-              <article class="service-benefit-card fade-up">
-                <span aria-hidden="true">{{ loop.index }}</span>
-                <h3>{{ item.title }}</h3>
-                <p>{{ item.description }}</p>
-              </article>
-            {% endfor %}
-          </div>
-        </div>
-      </section>
-
-      <section class="how-it-works services-process" id="postup">
-        <div class="container">
-          <div class="section-header fade-up">
-            <span class="section-eyebrow">Jak bude oprava probíhat</span>
-            <h2>Jednoduše a bez překvapení</h2>
-            <p>Nejdřív zjistíme stav zařízení. Opravu spustíme až po odsouhlasení ceny.</p>
-          </div>
-          <div class="steps-grid">
-            {% for step in services.process %}
-              <div class="step-card fade-up">
-                <div class="step-number">{{ loop.index }}</div>
-                <h3>{{ step.title }}</h3>
-                <p>{{ step.description }}</p>
-              </div>
-            {% endfor %}
-          </div>
-        </div>
-      </section>
-
-      <section class="service-pricing" id="orientacni-ceny">
-        <div class="container">
-          <div class="section-header fade-up">
-            <span class="section-eyebrow">Kolik to stojí</span>
-            <h2>Orientační ceny nejčastějších zásahů</h2>
-            <p>
-              Přesnou cenu řekneme po diagnostice podle modelu a rozsahu závady. Opravu bez souhlasu
-              nezahajujeme.
-            </p>
-          </div>
-          <div class="pricing-grid">
-            {% for item in pricing.items %}
-              <article class="price-card{% if item.featured %} featured{% endif %} fade-up">
-                {% if item.tag %}
-                  <span class="price-tag">{{ item.tag }}</span>
-                {% endif %}
-                <span class="price-icon">{{ loop.index }}</span>
-                <div class="price-name">{{ item.name }}</div>
-                <div class="price-desc">{{ item.description }}</div>
-                <div class="price-amount">
-                  <span class="from">od</span>
-                  <span class="num">{{ item.amount }}</span>
-                  <span class="unit">{{ item.unit }}</span>
-                </div>
-              </article>
-            {% endfor %}
-          </div>
-          <div class="pricing-note fade-up">
-            <p>{{ pricing.note | safe }}</p>
-            <a href="{{ business.phoneHref }}" class="btn btn-secondary" data-contact-link>
-              Ověřit cenu pro moje zařízení
+<main>
+  <section class="service-page-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Drobečková navigace">
+        <a href="{{ '/' | url }}">Úvod</a>
+        <span aria-hidden="true">/</span>
+        <span>Služby</span>
+      </nav>
+      <div class="service-page-hero-grid">
+        <div class="service-page-hero-content">
+          <span class="section-eyebrow">{{ services.hero.eyebrow }}</span>
+          <h1>{{ services.hero.title }}</h1>
+          <p>{{ services.hero.description }}</p>
+          <div class="hero-cta">
+            <a href="{{ business.phoneHref }}" class="btn btn-primary" data-contact-link>
+              Zavolat <span data-contact-display>{{ business.phoneDisplay }}</span>
             </a>
+            <a href="{{ '/kontakt/' | url }}" class="btn btn-secondary">Rychlá poptávka</a>
           </div>
-        </div>
-      </section>
-
-      <section class="faq service-faq" id="dotazy">
-        <div class="container">
-          <div class="section-header fade-up">
-            <span class="section-eyebrow">Často se ptáte</span>
-            <h2>Máte dotazy? Tady jsou odpovědi</h2>
-            <p>Na konci by vám mělo být jasné, jak oprava probíhá, kolik stojí a co čekat dál.</p>
-          </div>
-          <div class="faq-list">
-            {% for item in faq %}
-              <div class="faq-item fade-up">
-                <button class="faq-question" aria-expanded="false">
-                  <span>{{ item.question }}</span>
-                  <span class="faq-toggle" aria-hidden="true">+</span>
-                </button>
-                <div class="faq-answer">
-                  <div class="faq-answer-inner">{{ item.answer | safe }}</div>
-                </div>
-              </div>
+          <div class="hero-trust">
+            {% for item in services.hero.trust %}
+            <div class="hero-trust-item">{{ item }}</div>
             {% endfor %}
           </div>
-          <p class="faq-cta fade-up">
-            Chcete si otázky projít samostatně?
-            <a href="{{ '/faq/' | url }}">Otevřít plnou FAQ stránku</a>.
-          </p>
         </div>
-      </section>
 
-      <section class="service-page-cta">
-        <div class="container">
-          <div class="service-page-cta-panel fade-up">
+        <div class="service-command-panel fade-up" aria-label="Rychlé shrnutí servisu">
+          <img
+            src="{{ '/images/service-devices.png' | url }}"
+            alt="Přehled servisovaných zařízení a nástrojů"
+            class="service-command-image"
+          />
+          <div class="service-command-list">
+            {% for stat in services.hero.stats %}
             <div>
-              <span class="section-eyebrow">Jsme tady pro vás</span>
-              <h2>{{ services.cta.title }}</h2>
-              <p>{{ services.cta.description }}</p>
+              <strong>{{ stat.value }}</strong>
+              <span>{{ stat.label }}</span>
             </div>
-            <div class="service-page-cta-actions">
-              <a href="{{ business.phoneHref }}" class="btn btn-primary" data-contact-link>
-                <span data-contact-display>{{ business.phoneDisplay }}</span>
-              </a>
-              <a href="{{ '/kontakt/' | url }}" class="btn btn-secondary">Nezávazná poptávka</a>
-            </div>
+            {% endfor %}
           </div>
         </div>
-      </section>
-    </main>
+      </div>
+    </div>
+  </section>
 
-    {%- include "footer.html" -%}
+  <section class="service-problems" id="problemy">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-eyebrow">Je tohle váš problém?</span>
+        <h2>Známe situace, kdy technika přestane poslouchat v nejhorší chvíli</h2>
+        <p>
+          Nejdřív popíšeme problém tak, jak ho řešíte vy. Teprve potom vybíráme správný servisní
+          postup.
+        </p>
+      </div>
+      <div class="service-problem-grid">
+        {% for item in services.problems %}
+        <article class="service-problem-card fade-up">
+          <span class="service-problem-icon">{{ loop.index }}</span>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
 
-    {%- include "floating-actions.html" -%}
+  <section class="service-solution" id="reseni">
+    <div class="container">
+      <div class="service-solution-grid">
+        <div class="service-solution-copy fade-up">
+          <span class="section-eyebrow">{{ services.solution.eyebrow }}</span>
+          <h2>{{ services.solution.title }}</h2>
+          <p>{{ services.solution.description }}</p>
+        </div>
+        <div class="service-solution-points fade-up">
+          {% for point in services.solution.points %}
+          <div class="service-solution-point">
+            <span aria-hidden="true">{{ loop.index }}</span>
+            <p>{{ point }}</p>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </section>
 
-    {%- include "cookie.html" -%}
+  <section class="services service-page-list" id="prehled">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-eyebrow">Zde je řešení na vaše problémy</span>
+        <h2>Vybereme servis podle závady, ne podle šablony</h2>
+        <p>
+          Každou opravu začínáme diagnostikou. Díky tomu víte, co je špatně, kolik to bude stát a
+          jestli se oprava vyplatí.
+        </p>
+      </div>
+      <div class="service-detail-grid">
+        {% for item in services.items %}
+        <article class="service-detail-card fade-up" id="{{ item.id }}">
+          <div class="service-detail-header">
+            <div class="service-icon">{{ loop.index }}</div>
+            <h3>{{ item.title }}</h3>
+          </div>
+          <p>{{ item.description }}</p>
+          <ul class="service-points">
+            {% for point in item.points %}
+            <li>{{ point }}</li>
+            {% endfor %}
+          </ul>
+          <a href="{{ '/kontakt/' | url }}" class="service-detail-link">Poptat tuto službu</a>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
 
-    <script src="{{ '/js/site-config.js' | url }}"></script>
-    <script src="{{ '/js/main.js' | url }}"></script>
-  </body>
-</html>
+  <section class="service-proof" aria-labelledby="service-proof-heading">
+    <div class="container">
+      <div class="service-proof-grid">
+        <div class="fade-up">
+          <span class="section-eyebrow">Mluví za nás výsledky</span>
+          <h2 id="service-proof-heading">Servis stavíme na zkušenosti a jasné domluvě</h2>
+        </div>
+        <div class="service-proof-stats">
+          {% for item in services.proof %}
+          <div class="service-proof-stat fade-up">
+            <strong>{{ item.value }}</strong>
+            <span>{{ item.label }}</span>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-about">
+    <div class="container">
+      <div class="service-about-grid">
+        <div class="about-portrait fade-up">
+          <div class="portrait-frame">
+            {% if business.portraitImage %}
+            <img
+              class="portrait-photo"
+              src="{{ business.portraitImage }}"
+              alt="Jirka – majitel SNAP servisu telefonů a PC v Novém Boru"
+            />
+            {% endif %}
+            <div class="portrait-placeholder">
+              <div class="portrait-placeholder-hint">Jirka · SNAP Nový Bor</div>
+            </div>
+            <div class="portrait-name-tag">Jiří · osobní servis</div>
+          </div>
+        </div>
+        <div class="service-about-copy fade-up">
+          <span class="section-eyebrow">{{ services.about.eyebrow }}</span>
+          <h2>{{ services.about.title }}</h2>
+          {% for paragraph in services.about.paragraphs %}
+          <p>{{ paragraph }}</p>
+          {% endfor %}
+          <blockquote>„{{ services.about.quote }}”</blockquote>
+          <div class="hero-cta">
+            <a href="{{ business.phoneHref }}" class="btn btn-primary" data-contact-link>
+              Zavolat Jiřímu
+            </a>
+            <a href="{{ '/kontakt/' | url }}" class="btn btn-secondary">Poslat poptávku</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-cases">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-eyebrow">Příklady z praxe</span>
+        <h2>Typické situace, které řešíme nejčastěji</h2>
+        <p>Každý případ je jiný, ale princip zůstává stejný: nejdřív chránit data a peněženku.</p>
+      </div>
+      <div class="service-case-grid">
+        {% for item in services.cases %}
+        <article class="service-case-card fade-up">
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+          <strong>{{ item.result }}</strong>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials service-reviews">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-eyebrow">Co říkají zákazníci</span>
+        <h2>Důvěra vzniká jasnou komunikací</h2>
+        <p>Oprava má být srozumitelná od prvního telefonátu po předání hotového zařízení.</p>
+      </div>
+      <div class="testimonials-grid">
+        {% for item in services.reviews %}
+        <article class="testimonial-card fade-up">
+          <div class="stars" aria-label="Hodnocení 5 z 5">5/5</div>
+          <blockquote>„{{ item.quote }}”</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">{{ item.initials }}</div>
+            <div class="author-info">
+              <strong>{{ item.author }}</strong>
+              <span>{{ item.meta }}</span>
+            </div>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="service-benefits">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-eyebrow">Co službou získáte</span>
+        <h2>Nejde jen o výměnu dílu. Jde o klid, cenu předem a funkční zařízení</h2>
+      </div>
+      <div class="service-benefit-grid">
+        {% for item in services.benefits %}
+        <article class="service-benefit-card fade-up">
+          <span aria-hidden="true">{{ loop.index }}</span>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="how-it-works services-process" id="postup">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-eyebrow">Jak bude oprava probíhat</span>
+        <h2>Jednoduše a bez překvapení</h2>
+        <p>Nejdřív zjistíme stav zařízení. Opravu spustíme až po odsouhlasení ceny.</p>
+      </div>
+      <div class="steps-grid">
+        {% for step in services.process %}
+        <div class="step-card fade-up">
+          <div class="step-number">{{ loop.index }}</div>
+          <h3>{{ step.title }}</h3>
+          <p>{{ step.description }}</p>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="service-pricing" id="orientacni-ceny">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-eyebrow">Kolik to stojí</span>
+        <h2>Orientační ceny nejčastějších zásahů</h2>
+        <p>
+          Přesnou cenu řekneme po diagnostice podle modelu a rozsahu závady. Opravu bez souhlasu
+          nezahajujeme.
+        </p>
+      </div>
+      <div class="pricing-grid">
+        {% for item in pricing.items %}
+        <article class="price-card{% if item.featured %} featured{% endif %} fade-up">
+          {% if item.tag %}
+          <span class="price-tag">{{ item.tag }}</span>
+          {% endif %}
+          <span class="price-icon">{{ loop.index }}</span>
+          <div class="price-name">{{ item.name }}</div>
+          <div class="price-desc">{{ item.description }}</div>
+          <div class="price-amount">
+            <span class="from">od</span>
+            <span class="num">{{ item.amount }}</span>
+            <span class="unit">{{ item.unit }}</span>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+      <div class="pricing-note fade-up">
+        <p>{{ pricing.note | safe }}</p>
+        <a href="{{ business.phoneHref }}" class="btn btn-secondary" data-contact-link>
+          Ověřit cenu pro moje zařízení
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq service-faq" id="dotazy">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-eyebrow">Často se ptáte</span>
+        <h2>Máte dotazy? Tady jsou odpovědi</h2>
+        <p>Na konci by vám mělo být jasné, jak oprava probíhá, kolik stojí a co čekat dál.</p>
+      </div>
+      <div class="faq-list">
+        {% for item in faq %}
+        <div class="faq-item fade-up">
+          <button class="faq-question" aria-expanded="false">
+            <span>{{ item.question }}</span>
+            <span class="faq-toggle" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">{{ item.answer | safe }}</div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      <p class="faq-cta fade-up">
+        Chcete si otázky projít samostatně?
+        <a href="{{ '/faq/' | url }}">Otevřít plnou FAQ stránku</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="service-page-cta">
+    <div class="container">
+      <div class="service-page-cta-panel fade-up">
+        <div>
+          <span class="section-eyebrow">Jsme tady pro vás</span>
+          <h2>{{ services.cta.title }}</h2>
+          <p>{{ services.cta.description }}</p>
+        </div>
+        <div class="service-page-cta-actions">
+          <a href="{{ business.phoneHref }}" class="btn btn-primary" data-contact-link>
+            <span data-contact-display>{{ business.phoneDisplay }}</span>
+          </a>
+          <a href="{{ '/kontakt/' | url }}" class="btn btn-secondary">Nezávazná poptávka</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>

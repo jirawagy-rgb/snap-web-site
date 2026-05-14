@@ -26,7 +26,8 @@ module.exports = function (eleventyConfig) {
     dir: {
       input: '.',
       output: '_site',
-      includes: 'partials'
+      includes: 'partials',
+      layouts: 'layouts'
     },
     htmlTemplateEngine: 'njk',
     markdownTemplateEngine: 'njk',

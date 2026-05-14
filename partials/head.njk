@@ -1,0 +1,72 @@
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+{% set metadata = pageMetadata or {} %}
+{% set title = metadata.title or pageTitle %}
+{% set description = metadata.description or metaDescription %}
+{% set keywords = metadata.keywords or metaKeywords %}
+{% set canonicalUrl = metadata.canonicalUrl or canonicalUrl %}
+{% if metadata.canonicalPath is defined %}
+  {% set canonicalPath = metadata.canonicalPath %}
+{% endif %}
+{% set canonicalHref = canonicalUrl %}
+{% if not canonicalHref and canonicalPath is defined %}
+  {% set canonicalHref = business.url + canonicalPath %}
+{% endif %}
+{% set ogTitle = metadata.ogTitle or ogTitle or title %}
+{% set ogDescription = metadata.ogDescription or ogDescription or description %}
+{% set ogUrl = metadata.ogUrl or ogUrl or canonicalHref %}
+{% set ogImage = metadata.ogImage or ogImage or business.image %}
+{% set twitterTitle = metadata.twitterTitle or twitterTitle or ogTitle %}
+{% set twitterDescription = metadata.twitterDescription or twitterDescription or ogDescription %}
+<title>{{ title }}</title>
+
+{% if description %}
+  <meta name="description" content="{{ description }}" />
+{% endif %}
+{% if keywords %}
+  <meta name="keywords" content="{{ keywords }}" />
+{% endif %}
+<meta name="author" content="Jiří – SNAP Servis telefonů a PC" />
+<meta name="robots" content="{{ robots or 'index, follow' }}" />
+<meta name="theme-color" content="#175C62" />
+{% if canonicalHref %}
+  <link rel="canonical" href="{{ canonicalHref }}" />
+{% endif %}
+
+{% if ogTitle or title %}
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="cs_CZ" />
+  <meta property="og:title" content="{{ ogTitle }}" />
+  {% if ogDescription %}
+    <meta property="og:description" content="{{ ogDescription }}" />
+  {% endif %}
+  <meta property="og:site_name" content="SNAP – Servis telefonů a PC" />
+  {% if ogUrl %}
+    <meta property="og:url" content="{{ ogUrl }}" />
+  {% endif %}
+  <meta property="og:image" content="{{ ogImage }}" />
+{% endif %}
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="{{ twitterTitle }}" />
+{% if twitterDescription %}
+  <meta name="twitter:description" content="{{ twitterDescription }}" />
+{% endif %}
+
+<link
+  rel="icon"
+  type="image/svg+xml"
+  href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230F1729%22/%3E%3Ccircle cx=%2250%22 cy=%2218%22 r=%227%22 fill=%22%23FF5A36%22/%3E%3Ctext x=%2250%25%22 y=%2258%25%22 font-family=%22Arial Black,sans-serif%22 font-size=%2240%22 font-weight=%22900%22 fill=%22%23FFF8F0%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3ES%3C/text%3E%3C/svg%3E"
+/>
+
+{% if schemaPartial %}
+  {%- include schemaPartial -%}
+{% endif %}
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap"
+  rel="stylesheet"
+/>
+<link rel="stylesheet" href="{{ '/css/site.css' | url }}" />

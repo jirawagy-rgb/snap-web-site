@@ -1,93 +1,64 @@
 # SNAP Componentization Roadmap
 
-Last updated: 2026-05-03
+Last updated: 2026-05-12
 
 ## Goal
 
-Keep the current static deployment model, but structure the project so new pages and sections can be added without large copy/paste edits.
+Keep the static deployment model while maintaining enough shared structure that
+new pages and sections can be added without large copy/paste edits.
 
-## Stage 1: Stabilize Current Static Setup
+## Completed
 
-1. Keep `index.html` as the single public entry page.
-2. Keep shared behavior in `js/main.js` and shared constants in `js/site-config.js`.
-3. Continue CSS split approach (`tokens`, `base`, `style`, `utilities`, `accessibility`).
+- Eleventy now assembles the site from Nunjucks templates and shared partials.
+- Shared header, footer, cookie UI, and runtime JavaScript live outside page
+  templates.
+- Editable business, pricing, FAQ, and services content live in `content/*.json`.
+- The site has grown beyond the homepage to services, FAQ, contact, and privacy
+  policy pages.
+- Tailwind styles are authored in `css/input.css` and compiled into
+  `css/site.css`.
+- HTML linting covers the generated homepage, services, FAQ, contact, and privacy
+  policy pages.
 
-Done when:
+## Current Structure
 
-- Business constants are managed through `site-config.js`.
-- Style and behavior edits are no longer done inline in HTML.
+- Page templates: `index.njk`, `sluzby.njk`, `faq.njk`, `kontakt.njk`, and
+  `zasady-osobnich-udaju.njk`.
+- Shared fragments: `partials/`.
+- Data files: `content/business.json`, `content/pricing.json`,
+  `content/faq.json`, and `content/services.json`.
+- Static assets and generated CSS are passed through by `.eleventy.js`.
 
-## Stage 2: Split Reusable HTML Blocks
+## Next Improvements
 
-1. Identify repeated blocks:
+1. Add a lightweight link check for internal routes and anchor targets.
+2. Add repeatable browser smoke coverage for 390px, 768px, and 1280px viewports.
+3. Consider a shared page layout wrapper if more standalone pages are added.
+4. Move additional repeated CTA or card patterns into partials only when
+   duplication becomes costly.
+5. Document any future data schema changes in the README before relying on them
+   in templates.
 
-- Header + navigation
-- Footer
-- Cookie banner + cookie modal
-- Repeated CTA patterns
+## Operating Rules
 
-2. Move repeated HTML into partial files under `partials/`:
-
-- `partials/header.html`
-- `partials/footer.html`
-- `partials/cookie.html`
-
-3. Add a lightweight assembly step using one static generator (recommended: Eleventy).
-
-Done when:
-
-- Shared blocks exist once and are included into final pages.
-- Editing a shared block updates every page.
-
-## Stage 3: Move Content to Data Files
-
-1. Create `content/` JSON files for editable business content:
-
-- `content/business.json` (phone, hours, address)
-- `content/pricing.json` (pricing cards)
-- `content/faq.json` (FAQ entries)
-
-2. Render cards/lists from content files in templates.
-3. Keep Czech copy in data files to avoid accidental text drift.
-
-Done when:
-
-- Non-technical updates are mostly data-only edits.
-- Large section copy no longer requires touching template structure.
-
-## Stage 4: Multi-page Growth
-
-1. Add routes/pages only when needed:
-
-- `services.html`
-- `pricing.html`
-- `contact.html`
-
-2. Keep one shared design system and script bundle.
-3. Add a basic link checker and smoke tests in CI.
-
-Done when:
-
-- New pages can be added without duplicating nav/footer/cookie markup.
-- Build output remains static and host-friendly.
-
-## Recommended Tooling Path
-
-1. Start with current scripts:
-
-- `npm run format`
-- `npm run lint`
-
-2. Add static generation only when page count or update frequency grows.
-3. Keep migration reversible: generated HTML should still be deployable to any static host.
+- Keep deployment host-friendly by shipping `_site/` as static output.
+- Prefer content JSON updates when a section is already data-driven.
+- Keep navigation, cookie, and footer changes in shared partials.
+- Keep generated files intentional: do not hand-edit `_site/`, and do not
+  hand-edit `css/site.css`.
+- Keep validation records factual: passed command output, manual viewport
+  coverage, and skipped checks should be easy to distinguish.
 
 ## Risks and Mitigations
 
-- Risk: Over-engineering too early.
-  Mitigation: Stay on Stage 1 until content/page growth forces Stage 2.
+- Risk: Shared partial changes affect every page.
+  Mitigation: Run `npm run build`, `npm run format:check`, `npm run lint`, and
+  the smoke checklist before deployment.
 
 - Risk: SEO regressions during templating migration.
-  Mitigation: Keep existing meta tags and JSON-LD in shared layout template and compare output HTML before launch.
+  Mitigation: Keep page-level meta tags and JSON-LD explicit in templates, then
+  compare generated output before launch.
 
-- Risk: Broken interactions after splitting files.
-  Mitigation: Keep `data-*` hooks stable and run smoke tests before deploy.
+- Risk: Visual drift as new pages are added.
+  Mitigation: Reuse the existing design tokens and component patterns in
+  `css/input.css` before adding new styles.

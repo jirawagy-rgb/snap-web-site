@@ -1,0 +1,19 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "{{ business.url }}faq/#faq",
+    "mainEntity": [
+      {% for item in faq %}
+        {
+          "@type": "Question",
+          "name": {{ item.question | json | safe }},
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": {{ item.answer | stripHtml | json | safe }}
+          }
+        }{% if not loop.last %},{% endif %}
+      {% endfor %}
+    ]
+  }
+</script>

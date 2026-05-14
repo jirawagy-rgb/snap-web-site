@@ -102,7 +102,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Bricolage+Grotesque:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="/css/site.css" />
@@ -120,11 +120,11 @@
         </a>
         <nav class="nav-menu" id="navMenu" aria-label="Hlavní navigace">
           <a href="/" aria-current="page">Úvod</a>
-          <a href="/sluzby/" aria-current="false">Služby</a>
+          <a href="/sluzby/">Služby</a>
           <a href="/#cenik">Ceník</a>
           <a href="/#o-mne">O mně</a>
-          <a href="/faq/" aria-current="false">FAQ</a>
-          <a href="/kontakt/" aria-current="false">Kontakt</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/kontakt/">Kontakt</a>
         </nav>
         <div class="header-actions">
           <a href="tel:+420722190905" class="header-phone" data-contact-link>
@@ -146,92 +146,103 @@
     <!-- HERO -->
     <section class="hero">
       <div class="container">
-        <div class="hero-grid">
-          <div class="hero-content">
-            <div class="hero-badge">
-              <span class="hero-badge-dot" aria-hidden="true"></span>
-              Servis v Novém Boru
-              <span class="open-pill">
-                <span class="open-pill-dot" aria-hidden="true"></span>
-                7 dní v týdnu · 8-20 h
-              </span>
-            </div>
-            <h1>Oprava telefonu, notebooku i PC bez nejistoty.</h1>
-            <p class="hero-subtitle">
-              Osobní servis techniky v Novém Boru. Nejdřív zařízení prověříme, vysvětlíme závadu a
-              cenu potvrdíme <strong>před začátkem opravy</strong>.
-            </p>
-            <div class="hero-cta">
-              <a href="tel:+420722190905" class="btn btn-primary" data-contact-link>
-                Zavolat <span data-contact-display>722 190 905</span>
-              </a>
-              <a href="#kontakt" class="btn btn-secondary">Poslat nezávaznou poptávku</a>
-            </div>
-            <div class="hero-trust">
-              <div class="hero-trust-item">
-                <strong>Cena předem</strong>
-                <span>Opravu spustíme až po odsouhlasení.</span>
-              </div>
-              <div class="hero-trust-item">
-                <strong>Diagnostika</strong>
-                <span>Při následné opravě ji neúčtujeme.</span>
-              </div>
-              <div class="hero-trust-item">
-                <strong>Domluva po telefonu</strong>
-                <span>Návštěva probíhá po předchozí domluvě.</span>
-              </div>
-            </div>
+        <div class="hero-panel fade-up">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            Servis techniky v Novém Boru
+            <span class="open-pill">
+              <span class="open-pill-dot" aria-hidden="true"></span>
+              Po–Ne 8:00–20:00
+            </span>
           </div>
+          <h1>Oprava telefonu, notebooku i PC bez nejistoty.</h1>
+          <p class="hero-subtitle">
+            Rozbilo se zařízení, na kterém záleží? Ozvěte se. Závadu nejdřív prověříme, srozumitelně
+            vysvětlíme a cenu potvrdíme <strong>před začátkem opravy</strong>.
+          </p>
+          <div class="hero-cta">
+            <a href="tel:+420722190905" class="btn btn-primary" data-contact-link>
+              Zavolat <span data-contact-display>722 190 905</span>
+            </a>
+            <a href="#kontakt" class="btn btn-secondary">Poslat nezávaznou poptávku</a>
+          </div>
+        </div>
 
-          <div class="hero-media fade-up">
+        <div class="hero-proof-strip fade-up" aria-label="Hlavní výhody servisu">
+          <div class="hero-proof-item">
+            <span>01</span>
+            <strong>Cena předem</strong>
+            <p>Opravu spustíme až po odsouhlasení.</p>
+          </div>
+          <div class="hero-proof-item">
+            <span>02</span>
+            <strong>6+ let praxe</strong>
+            <p>Telefony, tablety, notebooky i PC.</p>
+          </div>
+          <div class="hero-proof-item">
+            <span>03</span>
+            <strong>Data řešíme opatrně</strong>
+            <p>Nejdřív bezpečí souborů, potom oprava.</p>
+          </div>
+          <div class="hero-proof-item">
+            <span>04</span>
+            <strong>Domluva po telefonu</strong>
+            <p>Návštěva probíhá po předchozí domluvě.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section class="story-section scenarios">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-media fade-up">
             <img
               src="/images/hero-repair-workbench.png"
               alt="Otevřený telefon na servisní podložce v čisté opravárenské dílně"
             />
-            <div class="hero-media-card">
-              <span>Typicky řešíme</span>
-              <strong>displeje, baterie, konektory, software a data</strong>
+          </div>
+          <div class="story-copy fade-up">
+            <span class="section-eyebrow">Je tohle váš problém?</span>
+            <h2>Závadu nemusíte umět pojmenovat. Stačí ji popsat lidsky.</h2>
+            <p>
+              Prasklý displej, černá obrazovka, pomalý počítač nebo notebook, který se nezapne.
+              Nejdřív zjistíme, co se děje, a potom doporučíme opravu, která dává smysl.
+            </p>
+            <div class="problem-list">
+              <span>Telefon po pádu</span>
+              <span>Nefunkční notebook</span>
+              <span>Pomalý počítač</span>
+              <span>Záchrana dat</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SCENARIOS -->
-    <section class="scenarios">
+    <!-- SOLUTION -->
+    <section class="story-section solution-band">
       <div class="container">
-        <div class="section-header fade-up">
-          <span class="section-eyebrow">Zní vám něco z toho povědomě?</span>
-          <h2>Známe to. Pomůžeme.</h2>
-          <p>Ať řešíte cokoli z toho – ozvěte se a my vám rovnou řekneme, jak na to.</p>
-        </div>
-        <div class="scenarios-grid">
-          <div class="scenario-card fade-up">
-            <span class="scenario-emoji">01</span>
-            <h3>Telefon spadl a displej nereaguje</h3>
+        <div class="story-grid story-grid-reverse">
+          <div class="story-copy fade-up">
+            <span class="section-eyebrow">Jak pomůžeme</span>
+            <h2>Nejdřív příčina, potom férový návrh opravy.</h2>
             <p>
-              Prasklý displej, nereagující dotyk, černá obrazovka. Většinu telefonů opravíme do 24
-              hodin – často ještě tentýž den.
+              U každého zařízení postupujeme stejně: krátký popis problému, diagnostika,
+              srozumitelný návrh opravy a potvrzení ceny. Když oprava nedává ekonomický smysl,
+              řekneme to rovnou.
             </p>
-            <a href="#kontakt" class="scenario-link">Chci opravit telefon</a>
+            <div class="story-actions">
+              <a href="/sluzby/" class="btn btn-secondary">Zobrazit služby</a>
+              <a href="#kontakt" class="scenario-link">Chci poradit s opravou</a>
+            </div>
           </div>
-          <div class="scenario-card fade-up">
-            <span class="scenario-emoji">02</span>
-            <h3>Notebook se nezapne a jsou v něm data</h3>
-            <p>
-              Žádná panika. Provedeme diagnostiku, řekneme, co se děje, a hlavně – uděláme všechno
-              pro záchranu vašich dat.
-            </p>
-            <a href="#kontakt" class="scenario-link">Potřebuji zachránit data</a>
-          </div>
-          <div class="scenario-card fade-up">
-            <span class="scenario-emoji">03</span>
-            <h3>Počítač je pomalý nebo se chová divně</h3>
-            <p>
-              Pomalý systém, podivné chování, plný disk? Vyčistíme, optimalizujeme, případně
-              přeinstalujeme – aby zase frčel.
-            </p>
-            <a href="#kontakt" class="scenario-link">Chci rychlejší PC</a>
+          <div class="story-media fade-up">
+            <img
+              src="/images/service-devices.png"
+              alt="Připravené zařízení a nástroje pro servis telefonů, tabletů a notebooků"
+            />
           </div>
         </div>
       </div>
@@ -241,67 +252,61 @@
     <section class="services" id="sluzby">
       <div class="container">
         <div class="section-header fade-up">
-          <span class="section-eyebrow">Co děláme</span>
-          <h2>Kompletní servis pod jednou střechou</h2>
+          <span class="section-eyebrow">Co řešíme nejčastěji</span>
+          <h2>Zde je řešení pro vaše zařízení</h2>
           <p>
-            Od popraskaného displeje po záchranu důležitých souborů. Telefony, tablety, notebooky i
-            stolní PC.
+            Domovská stránka je rozcestník. Vyberte typ opravy a detailní informace najdete na
+            stránce služeb.
           </p>
         </div>
-        <div class="services-grid">
-          <div class="service-card fade-up">
+        <div class="services-grid featured-services-grid">
+          <a href="/sluzby/#diagnostika" class="service-card fade-up">
+            <div class="service-image">
+              <img
+                src="/images/service-devices.png"
+                alt="Zařízení připravená k servisní diagnostice"
+              />
+            </div>
             <div class="service-icon">1</div>
             <h3>Diagnostika</h3>
             <p>
               Zjistíme příčinu závady a řekneme, co dává smysl opravit. Při následné opravě
               diagnostiku neúčtujeme.
             </p>
-          </div>
+            <span class="service-card-link">Chci vědět víc</span>
+          </a>
 
-          <div class="service-card fade-up">
+          <a href="/sluzby/#opravy-telefonu-tabletu" class="service-card fade-up">
+            <div class="service-image">
+              <img
+                src="/images/service-devices.png"
+                alt="Zařízení připravená k servisní diagnostice"
+              />
+            </div>
             <div class="service-icon">2</div>
             <h3>Opravy telefonů a tabletů</h3>
             <p>
               Řešíme prasklé displeje, baterie, nabíjecí konektory, tlačítka a další běžné závady
               mobilních zařízení.
             </p>
-          </div>
+            <span class="service-card-link">Chci vědět víc</span>
+          </a>
 
-          <div class="service-card fade-up">
+          <a href="/sluzby/#servis-notebooku-pc" class="service-card fade-up">
+            <div class="service-image">
+              <img
+                src="/images/service-devices.png"
+                alt="Zařízení připravená k servisní diagnostice"
+              />
+            </div>
             <div class="service-icon">3</div>
             <h3>Servis notebooků a PC</h3>
             <p>
               Opravíme notebook nebo stolní počítač, který se nezapíná, přehřívá, zpomaluje nebo má
               vadný díl.
             </p>
-          </div>
-
-          <div class="service-card fade-up">
-            <div class="service-icon">4</div>
-            <h3>Software a chyby systému</h3>
-            <p>
-              Najdeme příčinu pádů, modrých obrazovek, virů, nefunkčních aplikací nebo problémů po
-              aktualizaci.
-            </p>
-          </div>
-
-          <div class="service-card fade-up">
-            <div class="service-icon">5</div>
-            <h3>Instalace OS a zrychlení</h3>
-            <p>
-              Připravíme čistý systém, přeneseme data a zrychlíme starší počítač vhodným upgradem
-              nebo údržbou.
-            </p>
-          </div>
-
-          <div class="service-card fade-up">
-            <div class="service-icon">6</div>
-            <h3>Záchrana dat</h3>
-            <p>
-              Pomůžeme s obnovou pracovních souborů, fotek nebo účetnictví z poškozených disků, SSD,
-              flash disků a karet.
-            </p>
-          </div>
+            <span class="service-card-link">Chci vědět víc</span>
+          </a>
         </div>
         <div class="services-cta fade-up">
           <a href="/sluzby/" class="btn btn-secondary">Zobrazit všechny služby</a>
@@ -309,17 +314,78 @@
       </div>
     </section>
 
-    <!-- PRICING TEASER -->
-    <section class="pricing" id="cenik">
+    <!-- ABOUT -->
+    <section class="about" id="o-mne">
+      <div class="about-split">
+        <div class="about-photo-panel fade-up">
+          <div class="portrait-frame">
+            <img
+              class="portrait-photo"
+              src="/images/jiri-portrait.png"
+              alt="Jirka – majitel SNAP servisu telefonů a PC v Novém Boru"
+            />
+
+            <div class="portrait-placeholder">
+              <div class="portrait-placeholder-hint">Foto majitele lze doplnit</div>
+            </div>
+            <div class="portrait-name-tag">Jirka · SNAP Nový Bor</div>
+          </div>
+        </div>
+
+        <div class="about-content fade-up">
+          <span class="section-eyebrow">A kdo vám bude oporou?</span>
+          <h2>Za SNAPem stojí jeden člověk, který řeší zakázku osobně.</h2>
+          <p>
+            U servisu je důvěra stejně důležitá jako technika. Od začátku víte, komu voláte, kdo
+            zařízení převezme a kdo vám vysvětlí výsledek diagnostiky.
+          </p>
+          <p>
+            Žádné předávání mezi odděleními. Stejný člověk s vámi řeší převzetí, diagnostiku, opravu
+            i předání zařízení.
+          </p>
+          <p class="about-signoff">
+            „Moje pravidlo je jednoduché –
+            <strong>zacházím s vaším zařízením tak, jako by bylo moje vlastní.</strong>" — Jirka
+          </p>
+          <div class="about-cta">
+            <a href="tel:+420722190905" class="btn btn-primary" data-contact-link> Zavolejte mi </a>
+            <a href="#kontakt" class="btn btn-secondary">Napište přes formulář</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING AND PROOF -->
+    <section class="pricing proof-section" id="cenik">
       <div class="container">
         <div class="section-header fade-up">
-          <span class="section-eyebrow">Orientační ceny</span>
-          <h2>Od kolika to obvykle stojí</h2>
+          <span class="section-eyebrow">Mluví za nás výsledky</span>
+          <h2>Férový servis, který začíná jasnou cenou</h2>
           <p>
-            Nejčastější opravy a jejich startovní ceny. Přesnou cenu vám potvrdíme po diagnostice.
+            Orientační ceny slouží jako rychlá představa. Přesnou částku potvrdíme po diagnostice
+            podle modelu a rozsahu závady.
           </p>
         </div>
-        <div class="pricing-grid">
+        <div class="proof-stats fade-up">
+          <div>
+            <strong>6+</strong>
+            <span>let zkušeností</span>
+          </div>
+          <div>
+            <strong>1 000+</strong>
+            <span>opravených zařízení</span>
+          </div>
+          <div>
+            <strong>7/7</strong>
+            <span>domluva po telefonu</span>
+          </div>
+          <div>
+            <strong>6 měsíců</strong>
+            <span>záruka na práci</span>
+          </div>
+        </div>
+
+        <div class="pricing-grid compact-pricing-grid">
           <div class="price-card fade-up">
             <span class="price-icon">1</span>
             <div class="price-name">Výměna displeje (telefon)</div>
@@ -354,39 +420,6 @@
               <span class="unit">Kč</span>
             </div>
           </div>
-
-          <div class="price-card fade-up">
-            <span class="price-icon">4</span>
-            <div class="price-name">Reinstalace systému</div>
-            <div class="price-desc">Windows, macOS – včetně přenosu dat</div>
-            <div class="price-amount">
-              <span class="from">od</span>
-              <span class="num">990</span>
-              <span class="unit">Kč</span>
-            </div>
-          </div>
-
-          <div class="price-card fade-up">
-            <span class="price-icon">5</span>
-            <div class="price-name">Vyčištění a zrychlení PC</div>
-            <div class="price-desc">Optimalizace, odstranění virů</div>
-            <div class="price-amount">
-              <span class="from">od</span>
-              <span class="num">590</span>
-              <span class="unit">Kč</span>
-            </div>
-          </div>
-
-          <div class="price-card fade-up">
-            <span class="price-icon">6</span>
-            <div class="price-name">Záchrana dat</div>
-            <div class="price-desc">Z disku, SSD, paměťové karty</div>
-            <div class="price-amount">
-              <span class="from">od</span>
-              <span class="num">990</span>
-              <span class="unit">Kč</span>
-            </div>
-          </div>
         </div>
 
         <div class="pricing-note fade-up">
@@ -401,166 +434,20 @@
       </div>
     </section>
 
-    <!-- WHY US -->
-    <section class="why-us">
-      <div class="container">
-        <div class="section-header fade-up">
-          <span class="section-eyebrow">Proč SNAP</span>
-          <h2>Žádné překvapení na účtu</h2>
-          <p>
-            Víme, jak je to nepříjemné, když nefunguje technika. Snažíme se to udělat co
-            nejjednodušší.
-          </p>
-        </div>
-        <div class="why-grid">
-          <div class="why-card fade-up">
-            <span class="why-emoji">01</span>
-            <h3>Cena dopředu</h3>
-            <p>Po diagnostice řekneme přesnou cenu. Žádné dořešování za pochodu.</p>
-          </div>
-          <div class="why-card fade-up">
-            <span class="why-emoji">02</span>
-            <h3>Rychlá oprava</h3>
-            <p>Většinu běžných závad zvládneme do 24 hodin, často ještě tentýž den.</p>
-          </div>
-          <div class="why-card fade-up">
-            <span class="why-emoji">03</span>
-            <h3>Lokálně v Novém Boru</h3>
-            <p>Nikam neposílejte, donesete osobně, vyřešíme tváří v tvář.</p>
-          </div>
-          <div class="why-card fade-up">
-            <span class="why-emoji">04</span>
-            <h3>Bez technického blábolu</h3>
-            <p>Vysvětlíme vše lidsky a doporučíme nejvýhodnější řešení.</p>
-          </div>
-        </div>
-        <div class="support-visual fade-up">
-          <img
-            src="/images/service-devices.png"
-            alt="Připravené zařízení a nástroje pro servis telefonů, tabletů a notebooků"
-          />
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="about" id="o-mne">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-portrait fade-up">
-            <div class="portrait-frame">
-              <img
-                class="portrait-photo"
-                src="/images/jiri-portrait.png"
-                alt="Jirka – majitel SNAP servisu telefonů a PC v Novém Boru"
-              />
-
-              <div class="portrait-placeholder">
-                <div class="portrait-placeholder-hint">Foto majitele lze doplnit</div>
-              </div>
-              <div class="portrait-name-tag">Jirka · SNAP Nový Bor</div>
-            </div>
-          </div>
-
-          <div class="about-content fade-up">
-            <span class="section-eyebrow">O mně</span>
-            <h2>
-              Za SNAPem stojí <span class="underline">jeden člověk</span> – a to je vaše výhoda
-            </h2>
-            <p>
-              Ahoj, jmenuji se <strong>Jiří</strong> – ale klidně mi říkejte <strong>Jirka</strong>.
-              Opravám telefonů, tabletů, notebooků a počítačů se věnuji už přes 6 let. Začalo to
-              jako pomoc kamarádům a rodině, dnes je to moje práce – a baví mě to dál.
-            </p>
-            <p>
-              U mě <strong>nejednáte s recepcí ani s odděleními</strong>. Stejný člověk, kterému
-              zavoláte, je ten, kdo si vaše zařízení prohlédne, řekne vám rovnou, co se s ním dá
-              dělat, a sám ho opraví. Žádné předávání mezi techniky, žádné „uvidíme, co na to řeknou
-              v dílně".
-            </p>
-            <p>
-              Vím, jak nepříjemné je, když najednou nefunguje pracovní notebook nebo když je v
-              telefonu spousta fotek, o které byste neradi přišli. Proto se snažím
-              <strong>jednat férově, mluvit lidsky a vždycky dát přesnou cenu předem</strong> – ať
-              víte, do čeho jdete.
-            </p>
-
-            <div class="about-stats">
-              <div class="about-stat">
-                <span class="about-stat-num">6+</span>
-                <span class="about-stat-label">let zkušeností</span>
-              </div>
-              <div class="about-stat">
-                <span class="about-stat-num">1 000+</span>
-                <span class="about-stat-label">opravených zařízení</span>
-              </div>
-              <div class="about-stat">
-                <span class="about-stat-num">7/7</span>
-                <span class="about-stat-label">dostupnost</span>
-              </div>
-            </div>
-
-            <p class="about-signoff">
-              „Moje pravidlo je jednoduché –
-              <strong>zacházím s vaším zařízením tak, jako by bylo moje vlastní.</strong>" — Jirka
-            </p>
-
-            <div class="about-cta">
-              <a href="tel:+420722190905" class="btn btn-primary" data-contact-link>
-                Zavolejte mi
-              </a>
-              <a href="#kontakt" class="btn btn-secondary">Napište přes formulář</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- HOW IT WORKS -->
-    <section class="how-it-works">
-      <div class="container">
-        <div class="section-header fade-up">
-          <span class="section-eyebrow">Jak to probíhá</span>
-          <h2>Jednoduše ve třech krocích</h2>
-          <p>Bez stresu, bez čekání na e-maily, bez nečekaných cen.</p>
-        </div>
-        <div class="steps-grid">
-          <div class="step-card fade-up">
-            <div class="step-number">1</div>
-            <h3>Ozvěte se nám</h3>
-            <p>
-              Zavoláte nebo vyplníte formulář a domluvíme si termín. Návštěvy probíhají po předchozí
-              domluvě.
-            </p>
-          </div>
-          <div class="step-card fade-up">
-            <div class="step-number">2</div>
-            <h3>Diagnostika a cena</h3>
-            <p>Zařízení převezmeme, zjistíme závadu a sdělíme přesnou cenu i termín opravy.</p>
-          </div>
-          <div class="step-card fade-up">
-            <div class="step-number">3</div>
-            <h3>Oprava a vyzvednutí</h3>
-            <p>Po vašem schválení opravujeme. Dáme vědět, jakmile je hotovo. Funguje? Hotovo!</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- TESTIMONIALS -->
     <section class="testimonials">
       <div class="container">
         <div class="section-header fade-up">
           <span class="section-eyebrow">Co říkají zákazníci</span>
-          <h2>Spokojených klientů přibývá</h2>
+          <h2>A co o spolupráci říkají naši klienti?</h2>
           <p>Reálné ohlasy lidí, kterým jsme pomohli.</p>
         </div>
         <div class="testimonials-grid">
           <div class="testimonial-card fade-up">
             <div class="stars" aria-label="Hodnocení 5 z 5">5/5</div>
             <blockquote>
-              „Telefon mi spadl ráno, v poledne jsem ho měla zpátky s novým displejem. Cena přesně
-              jak řekli, žádné překvapení."
+              „Telefon mi spadl ráno, odpoledne jsem věděla cenu i termín. Oceňuji hlavně rychlou
+              domluvu."
             </blockquote>
             <div class="testimonial-author">
               <div class="author-avatar">JN</div>
@@ -570,25 +457,27 @@
               </div>
             </div>
           </div>
+
           <div class="testimonial-card fade-up">
             <div class="stars" aria-label="Hodnocení 5 z 5">5/5</div>
             <blockquote>
-              „Notebook s firemní účetní data se mi nezapnul. Kluci v SNAPu zachránili všechno –
-              fakt profesionálové."
+              „Notebook se nezapnul a měl jsem v něm práci. Nejdřív řešili data, až potom samotnou
+              opravu."
             </blockquote>
             <div class="testimonial-author">
               <div class="author-avatar">PK</div>
               <div class="author-info">
                 <strong>Petr K.</strong>
-                <span>OSVČ, Česká Lípa</span>
+                <span>Česká Lípa</span>
               </div>
             </div>
           </div>
+
           <div class="testimonial-card fade-up">
             <div class="stars" aria-label="Hodnocení 5 z 5">5/5</div>
             <blockquote>
-              „Konečně někdo, kdo to vysvětlí lidsky a neodírá. Vyčistili mi PC a jede líp než rok
-              zpátky."
+              „Po vyčištění a výměně disku jede počítač znatelně rychleji. Všechno mi vysvětlili
+              normálně lidsky."
             </blockquote>
             <div class="testimonial-author">
               <div class="author-avatar">MS</div>
@@ -607,8 +496,8 @@
       <div class="container">
         <div class="section-header fade-up">
           <span class="section-eyebrow">Časté dotazy</span>
-          <h2>Na co se ptáte nejčastěji</h2>
-          <p>Nenašli jste odpověď? Stačí zavolat – rádi poradíme.</p>
+          <h2>Než zavoláte, možná tu najdete odpověď</h2>
+          <p>Na homepage necháváme jen nejčastější otázky. Všechny odpovědi najdete ve FAQ.</p>
         </div>
         <div class="faq-list">
           <div class="faq-item fade-up">
@@ -661,6 +550,21 @@
       </div>
     </section>
 
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <div class="container">
+        <div class="final-cta-panel fade-up">
+          <span>Jsme tady pro vás</span>
+          <h2>Zarezervujte si rychlou konzultaci k opravě zdarma.</h2>
+          <p>
+            Stručně popíšete zařízení a problém. My vám řekneme, jaký postup dává smysl a kdy se na
+            opravu můžeme podívat.
+          </p>
+          <a href="#kontakt" class="btn btn-secondary">Poslat nezávaznou poptávku</a>
+        </div>
+      </div>
+    </section>
+
     <!-- CONTACT -->
     <section class="contact" id="kontakt">
       <div class="container">
@@ -703,8 +607,10 @@
 
           <div class="contact-form-wrap">
             <div id="form-content">
-              <h3 class="form-title">Nezávazná poptávka</h3>
-              <p class="form-subtitle">Vyplňte krátký formulář a my se vám obratem ozveme.</p>
+              <h3 class="form-title">Rychlá domluva opravy</h3>
+              <p class="form-subtitle">
+                Nejrychlejší je zavolat. Formulář je připravený pro budoucí odesílací službu.
+              </p>
 
               <form id="contact-form" action="" method="post">
                 <input
@@ -718,8 +624,8 @@
                 <input type="hidden" name="_subject" value="SNAP – nová poptávka z webu" />
                 <p id="form-error" class="form-error" role="alert" aria-live="assertive" hidden></p>
                 <p id="form-unavailable" class="form-unavailable" hidden>
-                  Online formulář bude aktivní po připojení odesílací služby. Do té doby prosím
-                  zavolejte na
+                  Online odeslání zatím není připojené. Pro domluvu opravy prosím rovnou zavolejte
+                  na
                   <a href="tel:+420722190905" data-contact-link>
                     <span data-contact-display>722 190 905</span> </a
                   >.
@@ -780,10 +686,11 @@
                 </div>
 
                 <button type="button" class="btn btn-primary btn-submit" id="contactSubmitBtn">
-                  <span id="contactSubmitLabel">Odeslat poptávku</span>
+                  <span id="contactSubmitLabel">Zavolat 722 190 905</span>
                 </button>
                 <p class="form-privacy">
-                  Odesláním souhlasíte se zpracováním údajů pro zaslání odpovědi.
+                  Po připojení online odesílání bude formulář sloužit pro nezávaznou písemnou
+                  poptávku.
                 </p>
               </form>
             </div>

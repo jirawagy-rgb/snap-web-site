@@ -4,20 +4,25 @@
   "private": true,
   "description": "Static website for SNAP servis",
   "scripts": {
+    "clean": "node -e \"require('fs').rmSync('_site', { recursive: true, force: true })\"",
     "css:build": "tailwindcss -i ./css/input.css -o ./css/site.css --minify",
     "css:watch": "tailwindcss -i ./css/input.css -o ./css/site.css --watch",
-    "build": "npm run css:build && eleventy",
+    "build": "npm run clean && npm run css:build && eleventy",
     "dev": "concurrently \"npm run css:watch\" \"eleventy --serve\"",
     "format": "prettier --write \"**/*.{html,css,js,md,json}\"",
     "format:check": "prettier --check \"**/*.{html,css,js,md,json}\"",
     "lint": "npm run lint:js && npm run lint:css && npm run lint:html",
     "lint:js": "eslint js/**/*.js",
     "lint:css": "stylelint \"css/**/*.css\"",
-    "lint:html": "npm run build && htmlhint index.html _site/index.html _site/sluzby/index.html _site/faq/index.html _site/kontakt/index.html _site/zasady-osobnich-udaju/index.html"
+    "lint:html": "npm run build && htmlhint index.html _site/index.html _site/sluzby/index.html _site/faq/index.html _site/kontakt/index.html _site/zasady-osobnich-udaju/index.html",
+    "serve:e2e": "npm run build && eleventy --serve --port=8080",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "E2E_HEADED=1 playwright test --headed"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.5",
     "@eslint/js": "^9.12.0",
+    "@playwright/test": "^1.60.0",
     "@tailwindcss/cli": "^4.3.0",
     "concurrently": "^9.2.1",
     "eslint": "^9.12.0",
